@@ -1,12 +1,13 @@
 package com.softaura.com.softaura.task.service;
 
+import com.softaura.com.softaura.common.exception.SpringLockedException;
+import com.softaura.com.softaura.common.exception.TaskAlreadySubmittedException;
 import com.softaura.com.softaura.config.security.UserPrincipal;
-import com.softaura.com.softaura.intern.entity.InternTask;
-import com.softaura.com.softaura.intern.repository.InternTaskRepository;
-import com.softaura.com.softaura.task.dto.InternTaskDTO;
-import com.softaura.com.softaura.task.entity.TaskSubmission;
+import com.softaura.com.softaura.sprint.entity.Sprint;
+import com.softaura.com.softaura.sprint.service.SprintService;
+import com.softaura.com.softaura.task.entity.InternTask;
 import com.softaura.com.softaura.task.enums.TaskStatus;
-import com.softaura.com.softaura.task.repository.TaskSubmissionRepository;
+import com.softaura.com.softaura.task.repository.InternTaskRepository;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.security.core.Authentication;
@@ -21,12 +22,11 @@ import java.util.List;
 public class InternTaskServiceImpl implements InternTaskService {
 
     private final InternTaskRepository internTaskRepository;
-    private final TaskSubmissionRepository submissionRepository;
+    private final SprintService sprintService;
 
-    // ================= GET MY TASKS (DASHBOARD) =================
-
+    // ✅ Get logged-in intern tasks
     @Override
-    public List<InternTaskDTO> getMyTasks(Authentication authentication) {
+    public List<InternTask> getMyTasks(Authentication authentication) {
 
         UserPrincipal principal =
                 (UserPrincipal) authentication.getPrincipal();
@@ -35,24 +35,13 @@ public class InternTaskServiceImpl implements InternTaskService {
 
         log.info("Fetching assigned tasks for internId={}", internId);
 
-        return internTaskRepository.findByInternId(internId)
-                .stream()
-                .map(it -> new InternTaskDTO(
-                        it.getId(),
-                        it.getTask().getId(),
-                        it.getTask().getTitle(),
-                        it.getTask().getDescription(),
-                        it.getTask().getDeadline(),
-                        it.getStatus()
-                ))
-                .toList();
+        return internTaskRepository.findByInternId(internId);
     }
 
-    // ================= SUBMIT TASK =================
-
+    // ✅ Submit task
     @Override
-    public TaskSubmission submitTask(
-            Long taskId,
+    public InternTask submitTask(
+            Long internTaskId,
             String submissionLink,
             Authentication authentication
     ) {
@@ -60,37 +49,88 @@ public class InternTaskServiceImpl implements InternTaskService {
         UserPrincipal principal =
                 (UserPrincipal) authentication.getPrincipal();
 
+
+
+
         Long internId = principal.getUserId();
 
-        // ✅ STEP-1: check task is assigned to this intern
-        InternTask internTask = internTaskRepository
-                .findByInternIdAndTask_Id(internId, taskId)
+        InternTask task = internTaskRepository
+                //   .findByIdAndInternId(internTaskId, internId)
+                .findById(internTaskId)
                 .orElseThrow(() ->
-                        new RuntimeException("Task not assigned to this intern"));
+                        new RuntimeException("Task not found for intern"));
 
-        // ✅ STEP-2: prevent duplicate submission
-        submissionRepository
-                .findByInternIdAndTask_Id(internId, taskId)
-                .ifPresent(existing -> {
-                    throw new RuntimeException("Task already submitted");
-                });
+// 🔐 Authorization check (RIGHT PLACE)
+        if (!task.getInternId().equals(internId)) {
+            throw new RuntimeException("You are not allowed to submit this task");
+        }
 
-        // ✅ STEP-3: create submission
-        TaskSubmission submission = TaskSubmission.builder()
-                .internId(internId)
-                .task(internTask.getTask())
-                .submissionUrl(submissionLink)
-                .status(TaskStatus.SUBMITTED)
-                .submittedAt(LocalDateTime.now())
-                .build();
+//        // 🔒 Sprint lock enforcement (✅ RIGHT PLACE)
+//        Sprint sprint = task.getSprint();
+//
+//        if (sprint != null && sprintService.isSprintLocked(sprint)) {
+//            throw new SpringLockedException(
+//                    "Sprint is locked. Task submission is no longer allowed."
+//            );
+//        }
 
-        // ✅ STEP-4: update assignment status
-        internTask.setStatus(TaskStatus.SUBMITTED);
-        internTaskRepository.save(internTask);
+        // 🔒 Role-based sprint lock enforcement (INTERN strict)
+        Sprint sprint = task.getSprint();
+        String role = String.valueOf(principal.getRole()); // INTERN / ADMIN / MENTOR
 
-        log.info("Task submitted: taskId={}, internId={}",
-                taskId, internId);
+        if (sprint != null
+                && sprintService.isSubmissionBlockedForIntern(sprint, role)) {
+            throw new SpringLockedException(
+                    "Sprint is locked. Task submission is no longer allowed."
+            );
+        }
 
-        return submissionRepository.save(submission);
+
+        if (task.getStatus() == TaskStatus.SUBMITTED) {
+            throw new TaskAlreadySubmittedException("Task already submitted");
+        }
+
+        task.setSubmissionLink(submissionLink);
+        task.setStatus(TaskStatus.SUBMITTED);
+        task.setSubmittedAt(LocalDateTime.now());
+
+        log.info("Task submitted successfully. taskId={}, internId={}",
+                internTaskId, internId);
+
+//        // 🔒 Sprint lock enforcement
+//        Sprint sprint = task.getSprint();
+//
+//        if (sprint != null && sprintService.isSpringLocked(sprint)) {
+//            throw new IllegalStateException(
+//                    "Sprint is locked. Task submission is no longer allowed."
+//            );
+//        }
+
+        return internTaskRepository.save(task);
     }
+
+    @Override
+    public List<InternTask> getMyCurrentSprintTask(Authentication authentication) {
+
+        // 🔐 Get logged-in intern
+        UserPrincipal principal =
+                (UserPrincipal) authentication.getPrincipal();
+
+        Long internId = principal.getUserId();
+
+        // 🔹 Current sprint ENTITY (not DTO)
+        Sprint currentSprint =
+                sprintService.getCurrentSprintEntity();
+
+        log.info(
+                "Fetching current sprint tasks for internId={}, sprintId={}",
+                internId,
+                currentSprint.getId()
+        );
+
+        // 🔹 Intern + Sprint based tasks (LIST)
+        return internTaskRepository
+                .findByInternIdAndSprint(internId, currentSprint);
+    }
+
 }

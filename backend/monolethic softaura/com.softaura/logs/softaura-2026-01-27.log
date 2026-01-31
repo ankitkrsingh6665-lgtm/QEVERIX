@@ -1,0 +1,949 @@
+2026-01-27 13:40:56 INFO  [] o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+2026-01-27 13:40:56 INFO  [] c.softaura.com.softaura.Application - Starting Application using Java 24 with PID 24608 (D:\monolethic softaura\com.softaura\com.softaura\target\classes started by HP in D:\monolethic softaura\com.softaura)
+2026-01-27 13:40:56 DEBUG [] c.softaura.com.softaura.Application - Running with Spring Boot v4.0.1, Spring v7.0.2
+2026-01-27 13:40:56 INFO  [] c.softaura.com.softaura.Application - No active profile set, falling back to 1 default profile: "default"
+2026-01-27 13:41:02 INFO  [] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-01-27 13:41:02 INFO  [] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 264 ms. Found 6 JPA repository interfaces.
+2026-01-27 13:41:04 INFO  [] o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8082 (http)
+2026-01-27 13:41:04 INFO  [] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8082"]
+2026-01-27 13:41:04 INFO  [] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-01-27 13:41:04 INFO  [] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.15]
+2026-01-27 13:41:04 INFO  [] o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 7770 ms
+2026-01-27 13:41:05 DEBUG [] c.s.c.s.c.security.JwtAuthFilter - Filter 'jwtAuthFilter' configured for use
+2026-01-27 13:41:05 INFO  [] org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-01-27 13:41:06 INFO  [] org.hibernate.orm.core - HHH000001: Hibernate ORM core version 7.2.0.Final
+2026-01-27 13:41:07 INFO  [] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-01-27 13:41:07 INFO  [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-01-27 13:41:08 INFO  [] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@684a802a
+2026-01-27 13:41:08 INFO  [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-01-27 13:41:08 WARN  [] org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-01-27 13:41:08 INFO  [] o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/softaura_auth]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 18.0
+	Default catalog/schema: softaura_auth/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-01-27 13:41:13 INFO  [] org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-01-27 13:41:13 INFO  [] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-01-27 13:41:14 INFO  [] o.s.d.j.r.q.QueryEnhancerFactories - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-01-27 13:41:17 WARN  [] o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-01-27 13:41:18 WARN  [] o.s.b.s.a.UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: 9f73b70e-aaac-45f6-abd9-90acabd0c318
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-01-27 13:41:18 INFO  [] o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-01-27 13:41:24 INFO  [] o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8082"]
+2026-01-27 13:41:24 INFO  [] o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8082 (http) with context path '/'
+2026-01-27 13:41:25 INFO  [] c.softaura.com.softaura.Application - Started Application in 30.35 seconds (process running for 44.03)
+2026-01-27 13:49:43 INFO  [] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-01-27 13:49:43 INFO  [] o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-01-27 13:49:43 INFO  [] o.s.web.servlet.DispatcherServlet - Completed initialization in 114 ms
+2026-01-27 13:49:45 INFO  [66b28dad] c.s.c.s.config.RequestIdFilter - Request started: GET /api/tasks/my
+2026-01-27 13:49:45 INFO  [66b28dad] c.s.c.s.t.s.InternTaskServiceImpl - Fetching assigned tasks for internId=8
+2026-01-27 13:49:48 WARN  [] c.s.c.s.config.ApiTimingFilter - SLOW API [GET /api/tasks/my] took 3040 ms
+2026-01-27 14:04:05 INFO  [da35a844] c.s.c.s.config.RequestIdFilter - Request started: POST /api/auth/login
+2026-01-27 14:04:08 WARN  [] c.s.c.s.config.ApiTimingFilter - SLOW API [POST /api/auth/login] took 2697 ms
+2026-01-27 14:04:17 INFO  [7aa8a23b] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 14:04:17 INFO  [7aa8a23b] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 14:04:17 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 101 ms
+2026-01-27 14:04:17 INFO  [544eecfb] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 14:04:17 INFO  [544eecfb] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 14:04:17 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 11 ms
+2026-01-27 14:04:17 INFO  [da546c9c] c.s.c.s.config.RequestIdFilter - Request started: GET /api/auth/me
+2026-01-27 14:04:17 INFO  [ae5e15df] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/dashboard/stats
+2026-01-27 14:04:17 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/auth/me] took 28 ms
+2026-01-27 14:04:17 INFO  [f605d0d2] c.s.c.s.config.RequestIdFilter - Request started: GET /api/auth/me
+2026-01-27 14:04:17 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/auth/me] took 12 ms
+2026-01-27 14:04:17 INFO  [ae5e15df] c.s.c.s.i.s.InternDashboardServiceImpl - Intern Dashboard Stats | internId=8 | total=2 | submitted=1 | reviewed=0 | progress=50%
+2026-01-27 14:04:18 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/dashboard/stats] took 399 ms
+2026-01-27 14:04:18 INFO  [845c6011] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/dashboard/stats
+2026-01-27 14:04:18 INFO  [845c6011] c.s.c.s.i.s.InternDashboardServiceImpl - Intern Dashboard Stats | internId=8 | total=2 | submitted=1 | reviewed=0 | progress=50%
+2026-01-27 14:04:18 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/dashboard/stats] took 17 ms
+2026-01-27 14:04:25 INFO  [55e90549] c.s.c.s.config.RequestIdFilter - Request started: GET /api/tasks/my
+2026-01-27 14:04:25 INFO  [c4beea84] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 14:04:25 INFO  [55e90549] c.s.c.s.t.s.InternTaskServiceImpl - Fetching assigned tasks for internId=8
+2026-01-27 14:04:25 INFO  [c4beea84] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 14:04:25 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 11 ms
+2026-01-27 14:04:25 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/tasks/my] took 45 ms
+2026-01-27 14:04:25 INFO  [3b21f89e] c.s.c.s.config.RequestIdFilter - Request started: GET /api/tasks/my
+2026-01-27 14:04:25 INFO  [3b21f89e] c.s.c.s.t.s.InternTaskServiceImpl - Fetching assigned tasks for internId=8
+2026-01-27 14:04:25 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/tasks/my] took 11 ms
+2026-01-27 14:06:25 INFO  [57cebe18] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 14:06:25 INFO  [57cebe18] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 14:06:26 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 159 ms
+2026-01-27 14:06:56 INFO  [22457b23] c.s.c.s.config.RequestIdFilter - Request started: POST /api/auth/login
+2026-01-27 14:06:57 WARN  [] c.s.c.s.config.ApiTimingFilter - SLOW API [POST /api/auth/login] took 1230 ms
+2026-01-27 14:07:05 INFO  [107886d2] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 14:07:05 INFO  [107886d2] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 14:07:05 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 28 ms
+2026-01-27 14:07:05 INFO  [38890064] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 14:07:05 INFO  [38890064] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 14:07:05 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 44 ms
+2026-01-27 14:07:05 INFO  [f45a1c8b] c.s.c.s.config.RequestIdFilter - Request started: GET /api/auth/me
+2026-01-27 14:07:05 INFO  [7588b0fd] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/dashboard/stats
+2026-01-27 14:07:05 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/auth/me] took 10 ms
+2026-01-27 14:07:05 INFO  [7588b0fd] c.s.c.s.i.s.InternDashboardServiceImpl - Intern Dashboard Stats | internId=8 | total=2 | submitted=1 | reviewed=0 | progress=50%
+2026-01-27 14:07:05 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/dashboard/stats] took 53 ms
+2026-01-27 14:07:05 INFO  [451efb32] c.s.c.s.config.RequestIdFilter - Request started: GET /api/auth/me
+2026-01-27 14:07:05 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/auth/me] took 21 ms
+2026-01-27 14:07:06 INFO  [565c0b49] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/dashboard/stats
+2026-01-27 14:07:06 INFO  [565c0b49] c.s.c.s.i.s.InternDashboardServiceImpl - Intern Dashboard Stats | internId=8 | total=2 | submitted=1 | reviewed=0 | progress=50%
+2026-01-27 14:07:06 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/dashboard/stats] took 33 ms
+2026-01-27 14:07:08 INFO  [37f6854f] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 14:07:08 INFO  [37f6854f] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 14:07:08 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 24 ms
+2026-01-27 14:07:08 INFO  [4d3a05af] c.s.c.s.config.RequestIdFilter - Request started: GET /api/tasks/my
+2026-01-27 14:07:08 INFO  [4d3a05af] c.s.c.s.t.s.InternTaskServiceImpl - Fetching assigned tasks for internId=8
+2026-01-27 14:07:08 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/tasks/my] took 29 ms
+2026-01-27 14:07:09 INFO  [c22f11df] c.s.c.s.config.RequestIdFilter - Request started: GET /api/tasks/my
+2026-01-27 14:07:09 INFO  [c22f11df] c.s.c.s.t.s.InternTaskServiceImpl - Fetching assigned tasks for internId=8
+2026-01-27 14:07:09 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/tasks/my] took 10 ms
+2026-01-27 14:07:23 INFO  [bf24b14b] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 14:07:23 INFO  [bf24b14b] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 14:07:23 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 17 ms
+2026-01-27 14:07:23 INFO  [41d1bd84] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 14:07:23 INFO  [41d1bd84] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 14:07:23 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 22 ms
+2026-01-27 14:07:23 INFO  [b2c1766d] c.s.c.s.config.RequestIdFilter - Request started: GET /api/tasks/my
+2026-01-27 14:07:23 INFO  [b6d8bbca] c.s.c.s.config.RequestIdFilter - Request started: GET /api/auth/me
+2026-01-27 14:07:23 INFO  [b2c1766d] c.s.c.s.t.s.InternTaskServiceImpl - Fetching assigned tasks for internId=8
+2026-01-27 14:07:23 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/tasks/my] took 18 ms
+2026-01-27 14:07:23 INFO  [1251a7ec] c.s.c.s.config.RequestIdFilter - Request started: GET /api/tasks/my
+2026-01-27 14:07:23 INFO  [1251a7ec] c.s.c.s.t.s.InternTaskServiceImpl - Fetching assigned tasks for internId=8
+2026-01-27 14:07:23 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/auth/me] took 53 ms
+2026-01-27 14:07:23 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/tasks/my] took 32 ms
+2026-01-27 14:07:23 INFO  [376d55a4] c.s.c.s.config.RequestIdFilter - Request started: GET /api/auth/me
+2026-01-27 14:07:23 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/auth/me] took 12 ms
+2026-01-27 14:09:02 INFO  [a87111f8] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 14:09:02 INFO  [a87111f8] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 14:09:02 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 40 ms
+2026-01-27 14:09:02 INFO  [3f66380c] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 14:09:02 INFO  [3f66380c] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 14:09:02 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 7 ms
+2026-01-27 14:09:02 INFO  [7d78d6c7] c.s.c.s.config.RequestIdFilter - Request started: GET /api/auth/me
+2026-01-27 14:09:02 INFO  [cec73d9b] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/dashboard/stats
+2026-01-27 14:09:02 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/auth/me] took 25 ms
+2026-01-27 14:09:02 INFO  [e40165fa] c.s.c.s.config.RequestIdFilter - Request started: GET /api/auth/me
+2026-01-27 14:09:02 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/auth/me] took 14 ms
+2026-01-27 14:09:02 INFO  [cec73d9b] c.s.c.s.i.s.InternDashboardServiceImpl - Intern Dashboard Stats | internId=8 | total=2 | submitted=1 | reviewed=0 | progress=50%
+2026-01-27 14:09:02 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/dashboard/stats] took 63 ms
+2026-01-27 14:09:02 INFO  [c5fa3cae] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/dashboard/stats
+2026-01-27 14:09:02 INFO  [c5fa3cae] c.s.c.s.i.s.InternDashboardServiceImpl - Intern Dashboard Stats | internId=8 | total=2 | submitted=1 | reviewed=0 | progress=50%
+2026-01-27 14:09:02 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/dashboard/stats] took 44 ms
+2026-01-27 14:09:04 INFO  [1875494a] c.s.c.s.config.RequestIdFilter - Request started: GET /api/tasks/my
+2026-01-27 14:09:04 INFO  [1875494a] c.s.c.s.t.s.InternTaskServiceImpl - Fetching assigned tasks for internId=8
+2026-01-27 14:09:04 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/tasks/my] took 11 ms
+2026-01-27 14:09:04 INFO  [6ec5cacd] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 14:09:04 INFO  [6ec5cacd] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 14:09:04 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 17 ms
+2026-01-27 14:09:04 INFO  [1ebceed7] c.s.c.s.config.RequestIdFilter - Request started: GET /api/tasks/my
+2026-01-27 14:09:04 INFO  [1ebceed7] c.s.c.s.t.s.InternTaskServiceImpl - Fetching assigned tasks for internId=8
+2026-01-27 14:09:04 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/tasks/my] took 14 ms
+2026-01-27 14:09:10 INFO  [b083b84a] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 14:09:10 INFO  [b083b84a] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 14:09:10 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 13 ms
+2026-01-27 14:09:10 INFO  [43b1f94f] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 14:09:10 INFO  [43b1f94f] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 14:09:10 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 38 ms
+2026-01-27 14:09:10 INFO  [3b88bdcc] c.s.c.s.config.RequestIdFilter - Request started: GET /api/tasks/my
+2026-01-27 14:09:10 INFO  [96d4272f] c.s.c.s.config.RequestIdFilter - Request started: GET /api/auth/me
+2026-01-27 14:09:10 INFO  [3b88bdcc] c.s.c.s.t.s.InternTaskServiceImpl - Fetching assigned tasks for internId=8
+2026-01-27 14:09:10 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/auth/me] took 12 ms
+2026-01-27 14:09:10 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/tasks/my] took 24 ms
+2026-01-27 14:09:10 INFO  [ae1bc635] c.s.c.s.config.RequestIdFilter - Request started: GET /api/auth/me
+2026-01-27 14:09:10 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/auth/me] took 15 ms
+2026-01-27 14:09:10 INFO  [57a644d3] c.s.c.s.config.RequestIdFilter - Request started: GET /api/tasks/my
+2026-01-27 14:09:10 INFO  [57a644d3] c.s.c.s.t.s.InternTaskServiceImpl - Fetching assigned tasks for internId=8
+2026-01-27 14:09:10 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/tasks/my] took 16 ms
+2026-01-27 14:21:09 INFO  [76d4038e] c.s.c.s.config.RequestIdFilter - Request started: POST /api/auth/login
+2026-01-27 14:21:10 WARN  [] c.s.c.s.config.ApiTimingFilter - SLOW API [POST /api/auth/login] took 1885 ms
+2026-01-27 14:21:17 INFO  [e429588c] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 14:21:17 INFO  [e429588c] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 14:21:17 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 40 ms
+2026-01-27 14:21:17 INFO  [1e973d1b] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 14:21:17 INFO  [1e973d1b] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 14:21:17 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 16 ms
+2026-01-27 14:21:17 INFO  [0c072c48] c.s.c.s.config.RequestIdFilter - Request started: GET /api/auth/me
+2026-01-27 14:21:17 INFO  [c481d516] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/dashboard/stats
+2026-01-27 14:21:17 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/auth/me] took 21 ms
+2026-01-27 14:21:17 INFO  [439cc5e6] c.s.c.s.config.RequestIdFilter - Request started: GET /api/auth/me
+2026-01-27 14:21:17 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/auth/me] took 10 ms
+2026-01-27 14:21:17 INFO  [c481d516] c.s.c.s.i.s.InternDashboardServiceImpl - Intern Dashboard Stats | internId=8 | total=2 | submitted=1 | reviewed=0 | progress=50%
+2026-01-27 14:21:17 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/dashboard/stats] took 90 ms
+2026-01-27 14:21:17 INFO  [083cf81c] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/dashboard/stats
+2026-01-27 14:21:17 INFO  [083cf81c] c.s.c.s.i.s.InternDashboardServiceImpl - Intern Dashboard Stats | internId=8 | total=2 | submitted=1 | reviewed=0 | progress=50%
+2026-01-27 14:21:17 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/dashboard/stats] took 33 ms
+2026-01-27 14:21:21 INFO  [ce9ba3eb] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 14:21:21 INFO  [ce9ba3eb] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 14:21:21 INFO  [e669453a] c.s.c.s.config.RequestIdFilter - Request started: GET /api/tasks/my
+2026-01-27 14:21:21 INFO  [e669453a] c.s.c.s.t.s.InternTaskServiceImpl - Fetching assigned tasks for internId=8
+2026-01-27 14:21:21 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 18 ms
+2026-01-27 14:21:21 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/tasks/my] took 39 ms
+2026-01-27 14:21:21 INFO  [0be24bb8] c.s.c.s.config.RequestIdFilter - Request started: GET /api/tasks/my
+2026-01-27 14:21:21 INFO  [0be24bb8] c.s.c.s.t.s.InternTaskServiceImpl - Fetching assigned tasks for internId=8
+2026-01-27 14:21:21 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/tasks/my] took 16 ms
+2026-01-27 14:21:31 INFO  [6c5436a7] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 14:21:31 INFO  [6c5436a7] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 14:21:31 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 6 ms
+2026-01-27 14:21:31 INFO  [8437f01d] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 14:21:31 INFO  [8437f01d] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 14:21:31 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 21 ms
+2026-01-27 14:21:31 INFO  [87c1a2d7] c.s.c.s.config.RequestIdFilter - Request started: GET /api/auth/me
+2026-01-27 14:21:31 INFO  [7bc76bad] c.s.c.s.config.RequestIdFilter - Request started: GET /api/tasks/my
+2026-01-27 14:21:31 INFO  [7bc76bad] c.s.c.s.t.s.InternTaskServiceImpl - Fetching assigned tasks for internId=8
+2026-01-27 14:21:31 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/auth/me] took 8 ms
+2026-01-27 14:21:31 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/tasks/my] took 13 ms
+2026-01-27 14:21:31 INFO  [96df63e7] c.s.c.s.config.RequestIdFilter - Request started: GET /api/tasks/my
+2026-01-27 14:21:31 INFO  [907f73b3] c.s.c.s.config.RequestIdFilter - Request started: GET /api/auth/me
+2026-01-27 14:21:31 INFO  [96df63e7] c.s.c.s.t.s.InternTaskServiceImpl - Fetching assigned tasks for internId=8
+2026-01-27 14:21:31 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/auth/me] took 9 ms
+2026-01-27 14:21:31 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/tasks/my] took 12 ms
+2026-01-27 14:21:34 INFO  [e48c20c1] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 14:21:34 INFO  [e48c20c1] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 14:21:34 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 11 ms
+2026-01-27 14:21:34 INFO  [87bbcc06] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 14:21:34 INFO  [87bbcc06] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 14:21:34 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 16 ms
+2026-01-27 14:21:34 INFO  [ec72dfd4] c.s.c.s.config.RequestIdFilter - Request started: GET /api/tasks/my
+2026-01-27 14:21:34 INFO  [eedba9fb] c.s.c.s.config.RequestIdFilter - Request started: GET /api/auth/me
+2026-01-27 14:21:34 INFO  [ec72dfd4] c.s.c.s.t.s.InternTaskServiceImpl - Fetching assigned tasks for internId=8
+2026-01-27 14:21:34 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/tasks/my] took 18 ms
+2026-01-27 14:21:34 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/auth/me] took 26 ms
+2026-01-27 14:21:34 INFO  [10cc87d8] c.s.c.s.config.RequestIdFilter - Request started: GET /api/tasks/my
+2026-01-27 14:21:34 INFO  [10cc87d8] c.s.c.s.t.s.InternTaskServiceImpl - Fetching assigned tasks for internId=8
+2026-01-27 14:21:34 INFO  [bae4963f] c.s.c.s.config.RequestIdFilter - Request started: GET /api/auth/me
+2026-01-27 14:21:34 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/tasks/my] took 38 ms
+2026-01-27 14:21:34 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/auth/me] took 30 ms
+2026-01-27 14:21:36 INFO  [445b91f3] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 14:21:36 INFO  [445b91f3] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 14:21:36 INFO  [a5273e3f] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/dashboard/stats
+2026-01-27 14:21:36 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 19 ms
+2026-01-27 14:21:36 INFO  [a5273e3f] c.s.c.s.i.s.InternDashboardServiceImpl - Intern Dashboard Stats | internId=8 | total=2 | submitted=1 | reviewed=0 | progress=50%
+2026-01-27 14:21:36 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/dashboard/stats] took 16 ms
+2026-01-27 14:21:36 INFO  [6bf5b787] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/dashboard/stats
+2026-01-27 14:21:36 INFO  [6bf5b787] c.s.c.s.i.s.InternDashboardServiceImpl - Intern Dashboard Stats | internId=8 | total=2 | submitted=1 | reviewed=0 | progress=50%
+2026-01-27 14:21:36 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/dashboard/stats] took 12 ms
+2026-01-27 14:21:44 INFO  [f88ac3ae] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 14:21:44 INFO  [40ab4df8] c.s.c.s.config.RequestIdFilter - Request started: GET /api/tasks/my
+2026-01-27 14:21:44 INFO  [f88ac3ae] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 14:21:44 INFO  [40ab4df8] c.s.c.s.t.s.InternTaskServiceImpl - Fetching assigned tasks for internId=8
+2026-01-27 14:21:44 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 11 ms
+2026-01-27 14:21:44 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/tasks/my] took 12 ms
+2026-01-27 14:21:44 INFO  [b457da9c] c.s.c.s.config.RequestIdFilter - Request started: GET /api/tasks/my
+2026-01-27 14:21:44 INFO  [b457da9c] c.s.c.s.t.s.InternTaskServiceImpl - Fetching assigned tasks for internId=8
+2026-01-27 14:21:44 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/tasks/my] took 12 ms
+2026-01-27 14:22:07 INFO  [a8345130] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 14:22:07 INFO  [a8345130] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 14:22:07 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 13 ms
+2026-01-27 14:22:07 INFO  [2b29245a] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 14:22:07 INFO  [2b29245a] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 14:22:07 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 18 ms
+2026-01-27 14:22:07 INFO  [dfa6e385] c.s.c.s.config.RequestIdFilter - Request started: GET /api/auth/me
+2026-01-27 14:22:07 INFO  [df28a99d] c.s.c.s.config.RequestIdFilter - Request started: GET /api/tasks/my
+2026-01-27 14:22:07 INFO  [df28a99d] c.s.c.s.t.s.InternTaskServiceImpl - Fetching assigned tasks for internId=8
+2026-01-27 14:22:07 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/auth/me] took 9 ms
+2026-01-27 14:22:07 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/tasks/my] took 11 ms
+2026-01-27 14:22:07 INFO  [267b4491] c.s.c.s.config.RequestIdFilter - Request started: GET /api/auth/me
+2026-01-27 14:22:07 INFO  [329ef888] c.s.c.s.config.RequestIdFilter - Request started: GET /api/tasks/my
+2026-01-27 14:22:07 INFO  [329ef888] c.s.c.s.t.s.InternTaskServiceImpl - Fetching assigned tasks for internId=8
+2026-01-27 14:22:07 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/auth/me] took 7 ms
+2026-01-27 14:22:07 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/tasks/my] took 9 ms
+2026-01-27 14:22:13 INFO  [750add4f] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 14:22:13 INFO  [750add4f] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 14:22:13 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 13 ms
+2026-01-27 14:22:13 INFO  [dab46e97] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 14:22:13 INFO  [dab46e97] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 14:22:13 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 35 ms
+2026-01-27 14:22:13 INFO  [cd40f2c0] c.s.c.s.config.RequestIdFilter - Request started: GET /api/auth/me
+2026-01-27 14:22:13 INFO  [96ff6e83] c.s.c.s.config.RequestIdFilter - Request started: GET /api/tasks/my
+2026-01-27 14:22:13 INFO  [96ff6e83] c.s.c.s.t.s.InternTaskServiceImpl - Fetching assigned tasks for internId=8
+2026-01-27 14:22:13 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/auth/me] took 15 ms
+2026-01-27 14:22:13 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/tasks/my] took 20 ms
+2026-01-27 14:22:13 INFO  [01f766d4] c.s.c.s.config.RequestIdFilter - Request started: GET /api/tasks/my
+2026-01-27 14:22:13 INFO  [24761379] c.s.c.s.config.RequestIdFilter - Request started: GET /api/auth/me
+2026-01-27 14:22:13 INFO  [01f766d4] c.s.c.s.t.s.InternTaskServiceImpl - Fetching assigned tasks for internId=8
+2026-01-27 14:22:13 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/tasks/my] took 14 ms
+2026-01-27 14:22:13 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/auth/me] took 9 ms
+2026-01-27 14:22:17 INFO  [c1d6b90f] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 14:22:17 INFO  [c1d6b90f] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 14:22:17 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 13 ms
+2026-01-27 14:22:17 INFO  [1f5fedcc] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 14:22:17 INFO  [1f5fedcc] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 14:22:17 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 23 ms
+2026-01-27 14:22:17 INFO  [9dc8967f] c.s.c.s.config.RequestIdFilter - Request started: GET /api/tasks/my
+2026-01-27 14:22:17 INFO  [9dc8967f] c.s.c.s.t.s.InternTaskServiceImpl - Fetching assigned tasks for internId=8
+2026-01-27 14:22:17 INFO  [39d44a76] c.s.c.s.config.RequestIdFilter - Request started: GET /api/auth/me
+2026-01-27 14:22:17 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/tasks/my] took 11 ms
+2026-01-27 14:22:17 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/auth/me] took 9 ms
+2026-01-27 14:22:17 INFO  [10c25a12] c.s.c.s.config.RequestIdFilter - Request started: GET /api/auth/me
+2026-01-27 14:22:17 INFO  [4471ac3d] c.s.c.s.config.RequestIdFilter - Request started: GET /api/tasks/my
+2026-01-27 14:22:17 INFO  [4471ac3d] c.s.c.s.t.s.InternTaskServiceImpl - Fetching assigned tasks for internId=8
+2026-01-27 14:22:17 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/auth/me] took 8 ms
+2026-01-27 14:22:17 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/tasks/my] took 8 ms
+2026-01-27 14:26:34 INFO  [07e652a8] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 14:26:34 INFO  [07e652a8] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 14:26:34 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 370 ms
+2026-01-27 14:26:34 INFO  [1c417b9d] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 14:26:34 INFO  [1c417b9d] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 14:26:34 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 11 ms
+2026-01-27 14:26:34 INFO  [6c400e4f] c.s.c.s.config.RequestIdFilter - Request started: GET /api/auth/me
+2026-01-27 14:26:34 INFO  [56151508] c.s.c.s.config.RequestIdFilter - Request started: GET /api/tasks/my
+2026-01-27 14:26:34 INFO  [56151508] c.s.c.s.t.s.InternTaskServiceImpl - Fetching assigned tasks for internId=8
+2026-01-27 14:26:34 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/auth/me] took 25 ms
+2026-01-27 14:26:34 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/tasks/my] took 22 ms
+2026-01-27 14:26:34 INFO  [5c918328] c.s.c.s.config.RequestIdFilter - Request started: GET /api/auth/me
+2026-01-27 14:26:34 INFO  [c3b435af] c.s.c.s.config.RequestIdFilter - Request started: GET /api/tasks/my
+2026-01-27 14:26:34 INFO  [c3b435af] c.s.c.s.t.s.InternTaskServiceImpl - Fetching assigned tasks for internId=8
+2026-01-27 14:26:34 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/auth/me] took 9 ms
+2026-01-27 14:26:34 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/tasks/my] took 9 ms
+2026-01-27 14:34:08 INFO  [93ba0f0d] c.s.c.s.config.RequestIdFilter - Request started: POST /api/auth/login
+2026-01-27 14:34:09 WARN  [] c.s.c.s.config.ApiTimingFilter - SLOW API [POST /api/auth/login] took 1442 ms
+2026-01-27 14:34:24 INFO  [018d0ff1] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 14:34:24 INFO  [018d0ff1] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 14:34:24 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 56 ms
+2026-01-27 14:34:24 INFO  [6a65244d] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 14:34:24 INFO  [6a65244d] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 14:34:24 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 9 ms
+2026-01-27 14:34:24 INFO  [f37736a0] c.s.c.s.config.RequestIdFilter - Request started: GET /api/auth/me
+2026-01-27 14:34:24 INFO  [f246efbf] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/dashboard/stats
+2026-01-27 14:34:24 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/auth/me] took 32 ms
+2026-01-27 14:34:24 INFO  [19127d0b] c.s.c.s.config.RequestIdFilter - Request started: GET /api/auth/me
+2026-01-27 14:34:24 INFO  [f246efbf] c.s.c.s.i.s.InternDashboardServiceImpl - Intern Dashboard Stats | internId=8 | total=2 | submitted=1 | reviewed=0 | progress=50%
+2026-01-27 14:34:24 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/dashboard/stats] took 112 ms
+2026-01-27 14:34:24 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/auth/me] took 56 ms
+2026-01-27 14:34:24 INFO  [5296dfe7] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/dashboard/stats
+2026-01-27 14:34:24 INFO  [5296dfe7] c.s.c.s.i.s.InternDashboardServiceImpl - Intern Dashboard Stats | internId=8 | total=2 | submitted=1 | reviewed=0 | progress=50%
+2026-01-27 14:34:24 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/dashboard/stats] took 20 ms
+2026-01-27 14:34:29 INFO  [8a8adcde] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 14:34:29 INFO  [8a8adcde] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 14:34:29 INFO  [69d398c4] c.s.c.s.config.RequestIdFilter - Request started: GET /api/tasks/my
+2026-01-27 14:34:29 INFO  [69d398c4] c.s.c.s.t.s.InternTaskServiceImpl - Fetching assigned tasks for internId=8
+2026-01-27 14:34:29 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 14 ms
+2026-01-27 14:34:29 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/tasks/my] took 21 ms
+2026-01-27 14:34:29 INFO  [8ba1c48b] c.s.c.s.config.RequestIdFilter - Request started: GET /api/tasks/my
+2026-01-27 14:34:29 INFO  [8ba1c48b] c.s.c.s.t.s.InternTaskServiceImpl - Fetching assigned tasks for internId=8
+2026-01-27 14:34:29 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/tasks/my] took 117 ms
+2026-01-27 14:34:43 INFO  [c08b101f] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 14:34:43 INFO  [c08b101f] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 14:34:43 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 9 ms
+2026-01-27 14:36:15 INFO  [483a15f4] c.s.c.s.config.RequestIdFilter - Request started: POST /api/tasks/submit
+2026-01-27 14:36:17 INFO  [483a15f4] c.s.c.s.t.s.InternTaskServiceImpl - Task submitted successfully. taskId=4, internId=8
+2026-01-27 14:36:17 WARN  [] c.s.c.s.config.ApiTimingFilter - SLOW API [POST /api/tasks/submit] took 2442 ms
+2026-01-27 14:36:17 INFO  [fa30dd90] c.s.c.s.config.RequestIdFilter - Request started: GET /api/tasks/my
+2026-01-27 14:36:17 INFO  [967ec6a1] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 14:36:17 INFO  [fa30dd90] c.s.c.s.t.s.InternTaskServiceImpl - Fetching assigned tasks for internId=8
+2026-01-27 14:36:17 INFO  [967ec6a1] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 14:36:17 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/tasks/my] took 36 ms
+2026-01-27 14:36:17 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 53 ms
+2026-01-27 14:36:18 INFO  [3e3d4a50] c.s.c.s.config.RequestIdFilter - Request started: GET /api/tasks/my
+2026-01-27 14:36:18 INFO  [3e3d4a50] c.s.c.s.t.s.InternTaskServiceImpl - Fetching assigned tasks for internId=8
+2026-01-27 14:36:18 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/tasks/my] took 9 ms
+2026-01-27 14:36:31 INFO  [8f6b8dac] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 14:36:31 INFO  [8f6b8dac] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 14:36:31 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 20 ms
+2026-01-27 15:59:36 WARN  [] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=39m24s79ms960µs800ns).
+2026-01-27 17:41:58 WARN  [] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2m47s239ms195µs600ns).
+2026-01-27 18:01:19 WARN  [] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=11m20s556ms226µs700ns).
+2026-01-27 20:44:35 WARN  [] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2h15m18s62ms265µs300ns).
+2026-01-27 20:47:07 INFO  [54396d13] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 20:47:08 INFO  [54396d13] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 20:47:08 WARN  [] c.s.c.s.config.ApiTimingFilter - SLOW API [GET /api/intern/profile] took 596 ms
+2026-01-27 20:47:08 INFO  [b3c6b8f8] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 20:47:08 INFO  [b3c6b8f8] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 20:47:08 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 11 ms
+2026-01-27 20:47:08 INFO  [ad7ce357] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/dashboard/stats
+2026-01-27 20:47:08 INFO  [08669c7c] c.s.c.s.config.RequestIdFilter - Request started: GET /api/auth/me
+2026-01-27 20:47:08 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/auth/me] took 36 ms
+2026-01-27 20:47:08 INFO  [ad7ce357] c.s.c.s.i.s.InternDashboardServiceImpl - Intern Dashboard Stats | internId=8 | total=2 | submitted=2 | reviewed=0 | progress=100%
+2026-01-27 20:47:08 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/dashboard/stats] took 59 ms
+2026-01-27 20:47:08 INFO  [63e29115] c.s.c.s.config.RequestIdFilter - Request started: GET /api/auth/me
+2026-01-27 20:47:08 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/auth/me] took 7 ms
+2026-01-27 20:47:08 INFO  [3838d35b] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/dashboard/stats
+2026-01-27 20:47:08 INFO  [3838d35b] c.s.c.s.i.s.InternDashboardServiceImpl - Intern Dashboard Stats | internId=8 | total=2 | submitted=2 | reviewed=0 | progress=100%
+2026-01-27 20:47:08 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/dashboard/stats] took 11 ms
+2026-01-27 20:47:20 INFO  [a98a9b1a] c.s.c.s.config.RequestIdFilter - Request started: GET /api/tasks/my
+2026-01-27 20:47:20 INFO  [13c091ce] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 20:47:20 INFO  [13c091ce] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 20:47:20 INFO  [a98a9b1a] c.s.c.s.t.s.InternTaskServiceImpl - Fetching assigned tasks for internId=8
+2026-01-27 20:47:20 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 22 ms
+2026-01-27 20:47:20 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/tasks/my] took 55 ms
+2026-01-27 20:47:20 INFO  [dfe42b7b] c.s.c.s.config.RequestIdFilter - Request started: GET /api/tasks/my
+2026-01-27 20:47:20 INFO  [dfe42b7b] c.s.c.s.t.s.InternTaskServiceImpl - Fetching assigned tasks for internId=8
+2026-01-27 20:47:20 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/tasks/my] took 7 ms
+2026-01-27 21:01:42 INFO  [93dec765] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 21:01:42 INFO  [358a3c15] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/dashboard/stats
+2026-01-27 21:01:42 INFO  [93dec765] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 21:01:43 INFO  [358a3c15] c.s.c.s.i.s.InternDashboardServiceImpl - Intern Dashboard Stats | internId=8 | total=2 | submitted=2 | reviewed=0 | progress=100%
+2026-01-27 21:01:43 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/dashboard/stats] took 348 ms
+2026-01-27 21:01:43 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 356 ms
+2026-01-27 21:01:43 INFO  [a4979ed9] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/dashboard/stats
+2026-01-27 21:01:43 INFO  [a4979ed9] c.s.c.s.i.s.InternDashboardServiceImpl - Intern Dashboard Stats | internId=8 | total=2 | submitted=2 | reviewed=0 | progress=100%
+2026-01-27 21:01:43 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/dashboard/stats] took 14 ms
+2026-01-27 21:02:18 INFO  [c098860a] c.s.c.s.config.RequestIdFilter - Request started: GET /api/tasks/my
+2026-01-27 21:02:18 INFO  [147213be] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 21:02:18 INFO  [c098860a] c.s.c.s.t.s.InternTaskServiceImpl - Fetching assigned tasks for internId=8
+2026-01-27 21:02:18 INFO  [147213be] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 21:02:18 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 47 ms
+2026-01-27 21:02:18 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/tasks/my] took 56 ms
+2026-01-27 21:02:18 INFO  [068c928f] c.s.c.s.config.RequestIdFilter - Request started: GET /api/tasks/my
+2026-01-27 21:02:18 INFO  [068c928f] c.s.c.s.t.s.InternTaskServiceImpl - Fetching assigned tasks for internId=8
+2026-01-27 21:02:18 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/tasks/my] took 12 ms
+2026-01-27 21:47:28 WARN  [] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=7m51s602ms770µs100ns).
+2026-01-27 21:51:03 INFO  [a37d73a6] c.s.c.s.config.RequestIdFilter - Request started: POST /api/auth/login
+2026-01-27 21:51:05 WARN  [] c.s.c.s.config.ApiTimingFilter - SLOW API [POST /api/auth/login] took 2158 ms
+2026-01-27 21:51:13 INFO  [05ac85cb] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 21:51:13 INFO  [05ac85cb] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 21:51:13 INFO  [e628370e] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 21:51:13 INFO  [e628370e] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 21:51:13 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 107 ms
+2026-01-27 21:51:13 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 31 ms
+2026-01-27 21:51:13 INFO  [79c0324d] c.s.c.s.config.RequestIdFilter - Request started: GET /api/auth/me
+2026-01-27 21:51:13 INFO  [70810d4e] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/dashboard/stats
+2026-01-27 21:51:13 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/auth/me] took 12 ms
+2026-01-27 21:51:13 INFO  [3c22a1a4] c.s.c.s.config.RequestIdFilter - Request started: GET /api/auth/me
+2026-01-27 21:51:13 INFO  [70810d4e] c.s.c.s.i.s.InternDashboardServiceImpl - Intern Dashboard Stats | internId=8 | total=2 | submitted=2 | reviewed=0 | progress=100%
+2026-01-27 21:51:13 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/auth/me] took 9 ms
+2026-01-27 21:51:13 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/dashboard/stats] took 51 ms
+2026-01-27 21:51:13 INFO  [ecf7636b] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/dashboard/stats
+2026-01-27 21:51:13 INFO  [ecf7636b] c.s.c.s.i.s.InternDashboardServiceImpl - Intern Dashboard Stats | internId=8 | total=2 | submitted=2 | reviewed=0 | progress=100%
+2026-01-27 21:51:13 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/dashboard/stats] took 17 ms
+2026-01-27 21:55:10 INFO  [87319952] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 21:55:10 INFO  [87319952] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 21:55:10 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 277 ms
+2026-01-27 21:55:10 INFO  [3c4b4e92] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 21:55:10 INFO  [3c4b4e92] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 21:55:10 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 11 ms
+2026-01-27 21:55:10 INFO  [911be0ec] c.s.c.s.config.RequestIdFilter - Request started: GET /api/auth/me
+2026-01-27 21:55:10 INFO  [594a13aa] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/dashboard/stats
+2026-01-27 21:55:10 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/auth/me] took 18 ms
+2026-01-27 21:55:11 INFO  [594a13aa] c.s.c.s.i.s.InternDashboardServiceImpl - Intern Dashboard Stats | internId=8 | total=2 | submitted=2 | reviewed=0 | progress=100%
+2026-01-27 21:55:11 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/dashboard/stats] took 69 ms
+2026-01-27 21:55:11 INFO  [f8fd75e7] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/dashboard/stats
+2026-01-27 21:55:11 INFO  [df4a67e5] c.s.c.s.config.RequestIdFilter - Request started: GET /api/auth/me
+2026-01-27 21:55:11 INFO  [f8fd75e7] c.s.c.s.i.s.InternDashboardServiceImpl - Intern Dashboard Stats | internId=8 | total=2 | submitted=2 | reviewed=0 | progress=100%
+2026-01-27 21:55:11 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/auth/me] took 13 ms
+2026-01-27 21:55:11 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/dashboard/stats] took 13 ms
+2026-01-27 21:55:18 INFO  [91f25838] c.s.c.s.config.RequestIdFilter - Request started: GET /api/tasks/my
+2026-01-27 21:55:18 INFO  [91f25838] c.s.c.s.t.s.InternTaskServiceImpl - Fetching assigned tasks for internId=8
+2026-01-27 21:55:18 INFO  [c67ce127] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 21:55:18 INFO  [c67ce127] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 21:55:18 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 18 ms
+2026-01-27 21:55:18 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/tasks/my] took 46 ms
+2026-01-27 21:55:18 INFO  [b6ce4658] c.s.c.s.config.RequestIdFilter - Request started: GET /api/tasks/my
+2026-01-27 21:55:18 INFO  [b6ce4658] c.s.c.s.t.s.InternTaskServiceImpl - Fetching assigned tasks for internId=8
+2026-01-27 21:55:18 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/tasks/my] took 28 ms
+2026-01-27 21:55:21 INFO  [f895f5da] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 21:55:21 INFO  [f895f5da] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 21:55:21 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 13 ms
+2026-01-27 21:55:22 INFO  [845261c0] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 21:55:22 INFO  [845261c0] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 21:55:22 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 18 ms
+2026-01-27 21:55:22 INFO  [81e08ff3] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 21:55:22 INFO  [81e08ff3] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 21:55:22 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 9 ms
+2026-01-27 21:55:23 INFO  [b4159a88] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 21:55:23 INFO  [b4159a88] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 21:55:23 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 11 ms
+2026-01-27 21:55:24 INFO  [6fa2ab3c] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 21:55:24 INFO  [6fa2ab3c] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 21:55:24 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 12 ms
+2026-01-27 21:55:25 INFO  [e589c06f] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 21:55:25 INFO  [e589c06f] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 21:55:25 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 16 ms
+2026-01-27 21:55:26 INFO  [14dc195e] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 21:55:26 INFO  [14dc195e] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 21:55:26 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 12 ms
+2026-01-27 21:55:26 INFO  [1bb72cfb] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 21:55:26 INFO  [1bb72cfb] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 21:55:26 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 9 ms
+2026-01-27 21:55:26 INFO  [7f4dbc67] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 21:55:26 INFO  [7f4dbc67] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 21:55:26 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 19 ms
+2026-01-27 21:55:27 INFO  [132506e5] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 21:55:27 INFO  [8b3b4383] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/dashboard/stats
+2026-01-27 21:55:27 INFO  [132506e5] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 21:55:27 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 12 ms
+2026-01-27 21:55:27 INFO  [8b3b4383] c.s.c.s.i.s.InternDashboardServiceImpl - Intern Dashboard Stats | internId=8 | total=2 | submitted=2 | reviewed=0 | progress=100%
+2026-01-27 21:55:27 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/dashboard/stats] took 16 ms
+2026-01-27 21:55:27 INFO  [cfeec9cb] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/dashboard/stats
+2026-01-27 21:55:27 INFO  [cfeec9cb] c.s.c.s.i.s.InternDashboardServiceImpl - Intern Dashboard Stats | internId=8 | total=2 | submitted=2 | reviewed=0 | progress=100%
+2026-01-27 21:55:27 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/dashboard/stats] took 17 ms
+2026-01-27 21:55:47 INFO  [1b96258e] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 21:55:47 INFO  [1b96258e] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 21:55:47 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 10 ms
+2026-01-27 21:55:47 INFO  [1e47419c] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 21:55:47 INFO  [1e47419c] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 21:55:47 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 19 ms
+2026-01-27 21:55:47 INFO  [ef02d350] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 21:55:47 INFO  [ef02d350] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 21:55:47 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 19 ms
+2026-01-27 21:55:49 INFO  [9dfe869f] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 21:55:49 INFO  [9dfe869f] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 21:55:49 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 9 ms
+2026-01-27 21:55:49 INFO  [441245d7] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/dashboard/stats
+2026-01-27 21:55:49 INFO  [441245d7] c.s.c.s.i.s.InternDashboardServiceImpl - Intern Dashboard Stats | internId=8 | total=2 | submitted=2 | reviewed=0 | progress=100%
+2026-01-27 21:55:49 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/dashboard/stats] took 14 ms
+2026-01-27 21:55:49 INFO  [308986b7] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/dashboard/stats
+2026-01-27 21:55:49 INFO  [308986b7] c.s.c.s.i.s.InternDashboardServiceImpl - Intern Dashboard Stats | internId=8 | total=2 | submitted=2 | reviewed=0 | progress=100%
+2026-01-27 21:55:49 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/dashboard/stats] took 22 ms
+2026-01-27 21:57:54 INFO  [68c4a729] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 21:57:54 INFO  [68c4a729] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 21:57:54 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 257 ms
+2026-01-27 21:57:54 INFO  [39e7885b] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 21:57:54 INFO  [39e7885b] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 21:57:54 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 15 ms
+2026-01-27 21:57:54 INFO  [1ec7e20b] c.s.c.s.config.RequestIdFilter - Request started: GET /api/auth/me
+2026-01-27 21:57:54 INFO  [d8b5f9f6] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/dashboard/stats
+2026-01-27 21:57:54 INFO  [d8b5f9f6] c.s.c.s.i.s.InternDashboardServiceImpl - Intern Dashboard Stats | internId=8 | total=2 | submitted=2 | reviewed=0 | progress=100%
+2026-01-27 21:57:54 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/dashboard/stats] took 47 ms
+2026-01-27 21:57:54 INFO  [48f12d5d] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/dashboard/stats
+2026-01-27 21:57:54 INFO  [48f12d5d] c.s.c.s.i.s.InternDashboardServiceImpl - Intern Dashboard Stats | internId=8 | total=2 | submitted=2 | reviewed=0 | progress=100%
+2026-01-27 21:57:54 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/dashboard/stats] took 9 ms
+2026-01-27 21:57:54 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/auth/me] took 91 ms
+2026-01-27 21:57:54 INFO  [c380a44e] c.s.c.s.config.RequestIdFilter - Request started: GET /api/auth/me
+2026-01-27 21:57:54 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/auth/me] took 13 ms
+2026-01-27 21:58:05 INFO  [11cc7c6e] c.s.c.s.config.RequestIdFilter - Request started: GET /api/tasks/my
+2026-01-27 21:58:05 INFO  [585d9d2b] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 21:58:05 INFO  [585d9d2b] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 21:58:05 INFO  [11cc7c6e] c.s.c.s.t.s.InternTaskServiceImpl - Fetching assigned tasks for internId=8
+2026-01-27 21:58:05 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 8 ms
+2026-01-27 21:58:05 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/tasks/my] took 34 ms
+2026-01-27 21:58:05 INFO  [ba5f8689] c.s.c.s.config.RequestIdFilter - Request started: GET /api/tasks/my
+2026-01-27 21:58:05 INFO  [ba5f8689] c.s.c.s.t.s.InternTaskServiceImpl - Fetching assigned tasks for internId=8
+2026-01-27 21:58:05 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/tasks/my] took 12 ms
+2026-01-27 21:58:07 INFO  [a11d1f83] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/dashboard/stats
+2026-01-27 21:58:07 INFO  [104de6b2] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 21:58:07 INFO  [104de6b2] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 21:58:07 INFO  [a11d1f83] c.s.c.s.i.s.InternDashboardServiceImpl - Intern Dashboard Stats | internId=8 | total=2 | submitted=2 | reviewed=0 | progress=100%
+2026-01-27 21:58:07 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/dashboard/stats] took 16 ms
+2026-01-27 21:58:07 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 25 ms
+2026-01-27 21:58:07 INFO  [1aca5e08] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/dashboard/stats
+2026-01-27 21:58:07 INFO  [1aca5e08] c.s.c.s.i.s.InternDashboardServiceImpl - Intern Dashboard Stats | internId=8 | total=2 | submitted=2 | reviewed=0 | progress=100%
+2026-01-27 21:58:07 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/dashboard/stats] took 14 ms
+2026-01-27 21:58:07 INFO  [89077337] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 21:58:07 INFO  [89077337] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 21:58:07 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 18 ms
+2026-01-27 21:58:07 INFO  [505fcd82] c.s.c.s.config.RequestIdFilter - Request started: GET /api/tasks/my
+2026-01-27 21:58:07 INFO  [505fcd82] c.s.c.s.t.s.InternTaskServiceImpl - Fetching assigned tasks for internId=8
+2026-01-27 21:58:07 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/tasks/my] took 10 ms
+2026-01-27 21:58:07 INFO  [43a2be01] c.s.c.s.config.RequestIdFilter - Request started: GET /api/tasks/my
+2026-01-27 21:58:07 INFO  [43a2be01] c.s.c.s.t.s.InternTaskServiceImpl - Fetching assigned tasks for internId=8
+2026-01-27 21:58:07 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/tasks/my] took 9 ms
+2026-01-27 21:58:08 INFO  [ba0b92ad] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/dashboard/stats
+2026-01-27 21:58:08 INFO  [bd921814] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 21:58:08 INFO  [bd921814] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 21:58:08 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 13 ms
+2026-01-27 21:58:08 INFO  [ba0b92ad] c.s.c.s.i.s.InternDashboardServiceImpl - Intern Dashboard Stats | internId=8 | total=2 | submitted=2 | reviewed=0 | progress=100%
+2026-01-27 21:58:08 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/dashboard/stats] took 29 ms
+2026-01-27 21:58:08 INFO  [cfa870af] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/dashboard/stats
+2026-01-27 21:58:08 INFO  [cfa870af] c.s.c.s.i.s.InternDashboardServiceImpl - Intern Dashboard Stats | internId=8 | total=2 | submitted=2 | reviewed=0 | progress=100%
+2026-01-27 21:58:08 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/dashboard/stats] took 13 ms
+2026-01-27 21:59:50 INFO  [18803b65] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 21:59:50 INFO  [18803b65] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 21:59:50 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 174 ms
+2026-01-27 21:59:50 INFO  [4708775c] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 21:59:50 INFO  [4708775c] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 21:59:50 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 22 ms
+2026-01-27 21:59:50 INFO  [6270d672] c.s.c.s.config.RequestIdFilter - Request started: GET /api/auth/me
+2026-01-27 21:59:50 INFO  [4a40144b] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/dashboard/stats
+2026-01-27 21:59:50 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/auth/me] took 15 ms
+2026-01-27 21:59:51 INFO  [4a40144b] c.s.c.s.i.s.InternDashboardServiceImpl - Intern Dashboard Stats | internId=8 | total=2 | submitted=2 | reviewed=0 | progress=100%
+2026-01-27 21:59:51 INFO  [e43c554c] c.s.c.s.config.RequestIdFilter - Request started: GET /api/auth/me
+2026-01-27 21:59:51 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/dashboard/stats] took 61 ms
+2026-01-27 21:59:51 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/auth/me] took 31 ms
+2026-01-27 21:59:51 INFO  [ff8a0c5d] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/dashboard/stats
+2026-01-27 21:59:51 INFO  [ff8a0c5d] c.s.c.s.i.s.InternDashboardServiceImpl - Intern Dashboard Stats | internId=8 | total=2 | submitted=2 | reviewed=0 | progress=100%
+2026-01-27 21:59:51 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/dashboard/stats] took 19 ms
+2026-01-27 21:59:52 INFO  [65f2ed06] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 21:59:52 INFO  [c7876607] c.s.c.s.config.RequestIdFilter - Request started: GET /api/tasks/my
+2026-01-27 21:59:52 INFO  [65f2ed06] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 21:59:52 INFO  [c7876607] c.s.c.s.t.s.InternTaskServiceImpl - Fetching assigned tasks for internId=8
+2026-01-27 21:59:52 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 12 ms
+2026-01-27 21:59:52 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/tasks/my] took 15 ms
+2026-01-27 21:59:52 INFO  [2df9bc53] c.s.c.s.config.RequestIdFilter - Request started: GET /api/tasks/my
+2026-01-27 21:59:52 INFO  [2df9bc53] c.s.c.s.t.s.InternTaskServiceImpl - Fetching assigned tasks for internId=8
+2026-01-27 21:59:52 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/tasks/my] took 7 ms
+2026-01-27 21:59:59 INFO  [6757a4f3] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 21:59:59 INFO  [6757a4f3] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 21:59:59 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 10 ms
+2026-01-27 22:00:01 INFO  [a20b248d] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 22:00:01 INFO  [a20b248d] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 22:00:01 INFO  [b881c93e] c.s.c.s.config.RequestIdFilter - Request started: GET /api/tasks/my
+2026-01-27 22:00:01 INFO  [b881c93e] c.s.c.s.t.s.InternTaskServiceImpl - Fetching assigned tasks for internId=8
+2026-01-27 22:00:01 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 17 ms
+2026-01-27 22:00:01 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/tasks/my] took 15 ms
+2026-01-27 22:00:01 INFO  [4c36c766] c.s.c.s.config.RequestIdFilter - Request started: GET /api/tasks/my
+2026-01-27 22:00:01 INFO  [4c36c766] c.s.c.s.t.s.InternTaskServiceImpl - Fetching assigned tasks for internId=8
+2026-01-27 22:00:01 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/tasks/my] took 8 ms
+2026-01-27 22:00:02 INFO  [5327bee0] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 22:00:02 INFO  [5327bee0] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 22:00:02 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 17 ms
+2026-01-27 22:00:05 INFO  [753bca71] c.s.c.s.config.RequestIdFilter - Request started: GET /api/tasks/my
+2026-01-27 22:00:05 INFO  [753bca71] c.s.c.s.t.s.InternTaskServiceImpl - Fetching assigned tasks for internId=8
+2026-01-27 22:00:05 INFO  [0213cd7f] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 22:00:05 INFO  [0213cd7f] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 22:00:05 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/tasks/my] took 12 ms
+2026-01-27 22:00:05 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 9 ms
+2026-01-27 22:00:05 INFO  [c192b58c] c.s.c.s.config.RequestIdFilter - Request started: GET /api/tasks/my
+2026-01-27 22:00:05 INFO  [c192b58c] c.s.c.s.t.s.InternTaskServiceImpl - Fetching assigned tasks for internId=8
+2026-01-27 22:00:05 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/tasks/my] took 5 ms
+2026-01-27 22:06:54 INFO  [c8ffc818] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 22:06:54 INFO  [c8ffc818] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 22:06:54 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 245 ms
+2026-01-27 22:06:55 INFO  [4f1ff28f] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 22:06:55 INFO  [4f1ff28f] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 22:06:55 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 15 ms
+2026-01-27 22:06:56 INFO  [275f689f] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 22:06:56 INFO  [275f689f] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 22:06:56 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 14 ms
+2026-01-27 22:06:56 INFO  [2b19af40] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 22:06:56 INFO  [2b19af40] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 22:06:56 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 17 ms
+2026-01-27 22:06:57 INFO  [75b0715f] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 22:06:57 INFO  [75b0715f] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 22:06:57 INFO  [fc57677c] c.s.c.s.config.RequestIdFilter - Request started: GET /api/tasks/my
+2026-01-27 22:06:57 INFO  [fc57677c] c.s.c.s.t.s.InternTaskServiceImpl - Fetching assigned tasks for internId=8
+2026-01-27 22:06:57 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 23 ms
+2026-01-27 22:06:57 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/tasks/my] took 55 ms
+2026-01-27 22:06:57 INFO  [970267b8] c.s.c.s.config.RequestIdFilter - Request started: GET /api/tasks/my
+2026-01-27 22:06:57 INFO  [970267b8] c.s.c.s.t.s.InternTaskServiceImpl - Fetching assigned tasks for internId=8
+2026-01-27 22:06:57 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/tasks/my] took 9 ms
+2026-01-27 22:06:57 INFO  [f2173a4e] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 22:06:57 INFO  [f2173a4e] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 22:06:57 INFO  [44ba578a] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/dashboard/stats
+2026-01-27 22:06:57 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 8 ms
+2026-01-27 22:06:57 INFO  [44ba578a] c.s.c.s.i.s.InternDashboardServiceImpl - Intern Dashboard Stats | internId=8 | total=2 | submitted=2 | reviewed=0 | progress=100%
+2026-01-27 22:06:57 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/dashboard/stats] took 41 ms
+2026-01-27 22:06:57 INFO  [05f68d72] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/dashboard/stats
+2026-01-27 22:06:57 INFO  [05f68d72] c.s.c.s.i.s.InternDashboardServiceImpl - Intern Dashboard Stats | internId=8 | total=2 | submitted=2 | reviewed=0 | progress=100%
+2026-01-27 22:06:57 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/dashboard/stats] took 13 ms
+2026-01-27 22:06:59 INFO  [1678fef3] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 22:06:59 INFO  [1678fef3] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 22:06:59 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 8 ms
+2026-01-27 22:07:00 INFO  [a572e465] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 22:07:00 INFO  [a572e465] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 22:07:00 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 14 ms
+2026-01-27 22:07:00 INFO  [c9fb4033] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 22:07:00 INFO  [c9fb4033] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 22:07:00 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 12 ms
+2026-01-27 22:07:00 INFO  [a0401815] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 22:07:00 INFO  [a0401815] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 22:07:00 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 6 ms
+2026-01-27 22:07:00 INFO  [d6a86684] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 22:07:00 INFO  [d6a86684] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 22:07:00 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 14 ms
+2026-01-27 22:07:06 INFO  [2a25943a] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 22:07:06 INFO  [2a25943a] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 22:07:06 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 6 ms
+2026-01-27 22:09:29 INFO  [d622162d] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 22:09:29 INFO  [d622162d] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 22:09:29 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 330 ms
+2026-01-27 22:09:29 INFO  [281d3ada] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 22:09:29 INFO  [281d3ada] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 22:09:29 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 9 ms
+2026-01-27 22:09:29 INFO  [3b58e762] c.s.c.s.config.RequestIdFilter - Request started: GET /api/auth/me
+2026-01-27 22:09:29 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/auth/me] took 48 ms
+2026-01-27 22:09:29 INFO  [1efbdbbd] c.s.c.s.config.RequestIdFilter - Request started: GET /api/auth/me
+2026-01-27 22:09:29 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/auth/me] took 5 ms
+2026-01-27 22:31:25 INFO  [0eb57e5f] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 22:31:25 INFO  [0eb57e5f] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 22:31:26 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 308 ms
+2026-01-27 22:31:26 INFO  [cbc412df] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 22:31:26 INFO  [cbc412df] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 22:31:26 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 11 ms
+2026-01-27 22:31:26 INFO  [d06a623e] c.s.c.s.config.RequestIdFilter - Request started: GET /api/auth/me
+2026-01-27 22:31:26 INFO  [79eb2605] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/dashboard/stats
+2026-01-27 22:31:26 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/auth/me] took 32 ms
+2026-01-27 22:31:26 INFO  [436e966f] c.s.c.s.config.RequestIdFilter - Request started: GET /api/auth/me
+2026-01-27 22:31:26 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/auth/me] took 6 ms
+2026-01-27 22:31:26 INFO  [79eb2605] c.s.c.s.i.s.InternDashboardServiceImpl - Intern Dashboard Stats | internId=8 | total=2 | submitted=2 | reviewed=0 | progress=100%
+2026-01-27 22:31:26 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/dashboard/stats] took 74 ms
+2026-01-27 22:31:26 INFO  [3cd3b515] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/dashboard/stats
+2026-01-27 22:31:26 INFO  [3cd3b515] c.s.c.s.i.s.InternDashboardServiceImpl - Intern Dashboard Stats | internId=8 | total=2 | submitted=2 | reviewed=0 | progress=100%
+2026-01-27 22:31:26 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/dashboard/stats] took 17 ms
+2026-01-27 22:37:25 INFO  [2b61f447] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 22:37:25 INFO  [2b61f447] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 22:37:26 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 389 ms
+2026-01-27 22:37:32 INFO  [1e36946d] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 22:37:32 INFO  [cb816aff] c.s.c.s.config.RequestIdFilter - Request started: GET /api/tasks/my
+2026-01-27 22:37:32 INFO  [1e36946d] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 22:37:32 INFO  [cb816aff] c.s.c.s.t.s.InternTaskServiceImpl - Fetching assigned tasks for internId=8
+2026-01-27 22:37:32 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 18 ms
+2026-01-27 22:37:32 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/tasks/my] took 54 ms
+2026-01-27 22:37:32 INFO  [d100c111] c.s.c.s.config.RequestIdFilter - Request started: GET /api/tasks/my
+2026-01-27 22:37:32 INFO  [d100c111] c.s.c.s.t.s.InternTaskServiceImpl - Fetching assigned tasks for internId=8
+2026-01-27 22:37:32 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/tasks/my] took 9 ms
+2026-01-27 22:37:35 INFO  [b9a87502] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 22:37:35 INFO  [b9a87502] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 22:37:35 INFO  [42c05839] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/dashboard/stats
+2026-01-27 22:37:35 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 8 ms
+2026-01-27 22:37:35 INFO  [42c05839] c.s.c.s.i.s.InternDashboardServiceImpl - Intern Dashboard Stats | internId=8 | total=2 | submitted=2 | reviewed=0 | progress=100%
+2026-01-27 22:37:35 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/dashboard/stats] took 19 ms
+2026-01-27 22:37:35 INFO  [daf0bcc2] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/dashboard/stats
+2026-01-27 22:37:35 INFO  [daf0bcc2] c.s.c.s.i.s.InternDashboardServiceImpl - Intern Dashboard Stats | internId=8 | total=2 | submitted=2 | reviewed=0 | progress=100%
+2026-01-27 22:37:35 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/dashboard/stats] took 21 ms
+2026-01-27 22:40:05 INFO  [cdd83576] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 22:40:05 INFO  [cdd83576] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 22:40:05 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 18 ms
+2026-01-27 22:40:05 INFO  [f2eab897] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 22:40:05 INFO  [f2eab897] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 22:40:05 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 8 ms
+2026-01-27 22:40:05 INFO  [1879fc77] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/dashboard/stats
+2026-01-27 22:40:05 INFO  [af976948] c.s.c.s.config.RequestIdFilter - Request started: GET /api/auth/me
+2026-01-27 22:40:05 INFO  [1879fc77] c.s.c.s.i.s.InternDashboardServiceImpl - Intern Dashboard Stats | internId=8 | total=2 | submitted=2 | reviewed=0 | progress=100%
+2026-01-27 22:40:05 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/dashboard/stats] took 13 ms
+2026-01-27 22:40:05 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/auth/me] took 25 ms
+2026-01-27 22:40:05 INFO  [6f501674] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/dashboard/stats
+2026-01-27 22:40:05 INFO  [15ccc478] c.s.c.s.config.RequestIdFilter - Request started: GET /api/auth/me
+2026-01-27 22:40:05 INFO  [6f501674] c.s.c.s.i.s.InternDashboardServiceImpl - Intern Dashboard Stats | internId=8 | total=2 | submitted=2 | reviewed=0 | progress=100%
+2026-01-27 22:40:05 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/auth/me] took 8 ms
+2026-01-27 22:40:05 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/dashboard/stats] took 15 ms
+2026-01-27 22:40:07 INFO  [6e29f4e4] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 22:40:07 INFO  [6e29f4e4] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 22:40:07 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 24 ms
+2026-01-27 22:40:08 INFO  [4c0fa48a] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 22:40:08 INFO  [4c0fa48a] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 22:40:09 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 11 ms
+2026-01-27 22:40:10 INFO  [17daecba] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 22:40:10 INFO  [17daecba] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 22:40:10 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 11 ms
+2026-01-27 22:40:11 INFO  [b291a200] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 22:40:11 INFO  [b291a200] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 22:40:11 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 11 ms
+2026-01-27 22:40:12 INFO  [5681b23d] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 22:40:12 INFO  [5681b23d] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 22:40:12 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 10 ms
+2026-01-27 22:40:12 INFO  [e7c7a31c] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 22:40:12 INFO  [e7c7a31c] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 22:40:12 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 12 ms
+2026-01-27 22:40:12 INFO  [4ed50151] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 22:40:12 INFO  [4ed50151] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 22:40:12 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 14 ms
+2026-01-27 22:40:14 INFO  [6f8adde4] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 22:40:14 INFO  [1a50b22f] c.s.c.s.config.RequestIdFilter - Request started: GET /api/tasks/my
+2026-01-27 22:40:14 INFO  [6f8adde4] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 22:40:14 INFO  [1a50b22f] c.s.c.s.t.s.InternTaskServiceImpl - Fetching assigned tasks for internId=8
+2026-01-27 22:40:14 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 9 ms
+2026-01-27 22:40:14 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/tasks/my] took 9 ms
+2026-01-27 22:40:14 INFO  [d6549904] c.s.c.s.config.RequestIdFilter - Request started: GET /api/tasks/my
+2026-01-27 22:40:14 INFO  [d6549904] c.s.c.s.t.s.InternTaskServiceImpl - Fetching assigned tasks for internId=8
+2026-01-27 22:40:14 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/tasks/my] took 13 ms
+2026-01-27 22:40:22 INFO  [d5c3e061] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/dashboard/stats
+2026-01-27 22:40:22 INFO  [03365c5c] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 22:40:22 INFO  [03365c5c] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 22:40:22 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 7 ms
+2026-01-27 22:40:22 INFO  [d5c3e061] c.s.c.s.i.s.InternDashboardServiceImpl - Intern Dashboard Stats | internId=8 | total=2 | submitted=2 | reviewed=0 | progress=100%
+2026-01-27 22:40:22 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/dashboard/stats] took 14 ms
+2026-01-27 22:40:22 INFO  [42a26e97] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/dashboard/stats
+2026-01-27 22:40:22 INFO  [42a26e97] c.s.c.s.i.s.InternDashboardServiceImpl - Intern Dashboard Stats | internId=8 | total=2 | submitted=2 | reviewed=0 | progress=100%
+2026-01-27 22:40:22 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/dashboard/stats] took 11 ms
+2026-01-27 22:45:26 INFO  [9d26ae33] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 22:45:26 INFO  [9d26ae33] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 22:45:26 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 364 ms
+2026-01-27 22:45:26 INFO  [c696b352] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 22:45:26 INFO  [c696b352] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 22:45:26 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 13 ms
+2026-01-27 22:45:26 INFO  [f899abb8] c.s.c.s.config.RequestIdFilter - Request started: GET /api/auth/me
+2026-01-27 22:45:26 INFO  [e474edfe] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/dashboard/stats
+2026-01-27 22:45:26 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/auth/me] took 31 ms
+2026-01-27 22:45:26 INFO  [c72d15d1] c.s.c.s.config.RequestIdFilter - Request started: GET /api/auth/me
+2026-01-27 22:45:26 INFO  [e474edfe] c.s.c.s.i.s.InternDashboardServiceImpl - Intern Dashboard Stats | internId=8 | total=2 | submitted=2 | reviewed=0 | progress=100%
+2026-01-27 22:45:26 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/dashboard/stats] took 71 ms
+2026-01-27 22:45:26 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/auth/me] took 21 ms
+2026-01-27 22:45:26 INFO  [f616a61d] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/dashboard/stats
+2026-01-27 22:45:26 INFO  [f616a61d] c.s.c.s.i.s.InternDashboardServiceImpl - Intern Dashboard Stats | internId=8 | total=2 | submitted=2 | reviewed=0 | progress=100%
+2026-01-27 22:45:26 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/dashboard/stats] took 34 ms
+2026-01-27 22:45:39 INFO  [b6009366] c.s.c.s.config.RequestIdFilter - Request started: GET /api/tasks/my
+2026-01-27 22:45:39 INFO  [2846054b] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 22:45:39 INFO  [b6009366] c.s.c.s.t.s.InternTaskServiceImpl - Fetching assigned tasks for internId=8
+2026-01-27 22:45:39 INFO  [2846054b] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 22:45:39 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 16 ms
+2026-01-27 22:45:39 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/tasks/my] took 20 ms
+2026-01-27 22:45:39 INFO  [cd379fe7] c.s.c.s.config.RequestIdFilter - Request started: GET /api/tasks/my
+2026-01-27 22:45:39 INFO  [cd379fe7] c.s.c.s.t.s.InternTaskServiceImpl - Fetching assigned tasks for internId=8
+2026-01-27 22:45:39 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/tasks/my] took 13 ms
+2026-01-27 22:45:40 INFO  [9235d514] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/dashboard/stats
+2026-01-27 22:45:40 INFO  [055fa2c0] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 22:45:40 INFO  [055fa2c0] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 22:45:40 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 12 ms
+2026-01-27 22:45:40 INFO  [9235d514] c.s.c.s.i.s.InternDashboardServiceImpl - Intern Dashboard Stats | internId=8 | total=2 | submitted=2 | reviewed=0 | progress=100%
+2026-01-27 22:45:40 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/dashboard/stats] took 19 ms
+2026-01-27 22:45:40 INFO  [b714fe0c] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/dashboard/stats
+2026-01-27 22:45:40 INFO  [b714fe0c] c.s.c.s.i.s.InternDashboardServiceImpl - Intern Dashboard Stats | internId=8 | total=2 | submitted=2 | reviewed=0 | progress=100%
+2026-01-27 22:45:40 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/dashboard/stats] took 12 ms
+2026-01-27 22:46:54 INFO  [b20b476a] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 22:46:54 INFO  [b20b476a] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 22:46:54 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 122 ms
+2026-01-27 22:46:54 INFO  [047b27a5] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 22:46:54 INFO  [047b27a5] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 22:46:54 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 15 ms
+2026-01-27 22:46:54 INFO  [fd42588c] c.s.c.s.config.RequestIdFilter - Request started: GET /api/auth/me
+2026-01-27 22:46:54 INFO  [df428b4b] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/dashboard/stats
+2026-01-27 22:46:54 INFO  [df428b4b] c.s.c.s.i.s.InternDashboardServiceImpl - Intern Dashboard Stats | internId=8 | total=2 | submitted=2 | reviewed=0 | progress=100%
+2026-01-27 22:46:54 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/dashboard/stats] took 27 ms
+2026-01-27 22:46:54 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/auth/me] took 33 ms
+2026-01-27 22:46:54 INFO  [5e9410db] c.s.c.s.config.RequestIdFilter - Request started: GET /api/auth/me
+2026-01-27 22:46:54 INFO  [b7c99ef2] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/dashboard/stats
+2026-01-27 22:46:54 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/auth/me] took 14 ms
+2026-01-27 22:46:54 INFO  [b7c99ef2] c.s.c.s.i.s.InternDashboardServiceImpl - Intern Dashboard Stats | internId=8 | total=2 | submitted=2 | reviewed=0 | progress=100%
+2026-01-27 22:46:54 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/dashboard/stats] took 18 ms
+2026-01-27 22:55:50 INFO  [dc7403c0] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 22:55:50 INFO  [dc7403c0] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 22:55:51 WARN  [] c.s.c.s.config.ApiTimingFilter - SLOW API [GET /api/intern/profile] took 563 ms
+2026-01-27 22:55:51 INFO  [cbbc9d70] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 22:55:51 INFO  [cbbc9d70] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 22:55:51 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 21 ms
+2026-01-27 22:55:51 INFO  [780d1975] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/dashboard/stats
+2026-01-27 22:55:51 INFO  [780d1975] c.s.c.s.i.s.InternDashboardServiceImpl - Intern Dashboard Stats | internId=8 | total=2 | submitted=2 | reviewed=0 | progress=100%
+2026-01-27 22:55:51 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/dashboard/stats] took 108 ms
+2026-01-27 22:55:51 INFO  [33f838c1] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/dashboard/stats
+2026-01-27 22:55:51 INFO  [33f838c1] c.s.c.s.i.s.InternDashboardServiceImpl - Intern Dashboard Stats | internId=8 | total=2 | submitted=2 | reviewed=0 | progress=100%
+2026-01-27 22:55:51 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/dashboard/stats] took 23 ms
+2026-01-27 22:55:51 INFO  [2e13fe0d] c.s.c.s.config.RequestIdFilter - Request started: GET /api/auth/me
+2026-01-27 22:55:51 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/auth/me] took 43 ms
+2026-01-27 22:55:51 INFO  [5bdf68d5] c.s.c.s.config.RequestIdFilter - Request started: GET /api/auth/me
+2026-01-27 22:55:51 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/auth/me] took 9 ms
+2026-01-27 23:02:32 INFO  [936dcf1c] c.s.c.s.config.RequestIdFilter - Request started: GET /api/auth/me
+2026-01-27 23:02:33 WARN  [] c.s.c.s.config.ApiTimingFilter - SLOW API [GET /api/auth/me] took 934 ms
+2026-01-27 23:02:48 INFO  [e380d913] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 23:02:48 INFO  [e380d913] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 23:02:48 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 65 ms
+2026-01-27 23:02:48 INFO  [ff930545] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 23:02:48 INFO  [ff930545] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 23:02:48 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 11 ms
+2026-01-27 23:02:48 INFO  [5d1da3b9] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 23:02:48 INFO  [5d1da3b9] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 23:02:48 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 8 ms
+2026-01-27 23:02:50 INFO  [79b3eabf] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 23:02:50 INFO  [79b3eabf] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 23:02:51 INFO  [077d5a29] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/dashboard/stats
+2026-01-27 23:02:51 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 183 ms
+2026-01-27 23:02:51 INFO  [077d5a29] c.s.c.s.i.s.InternDashboardServiceImpl - Intern Dashboard Stats | internId=8 | total=2 | submitted=2 | reviewed=0 | progress=100%
+2026-01-27 23:02:51 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/dashboard/stats] took 37 ms
+2026-01-27 23:02:51 INFO  [1819b23c] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/dashboard/stats
+2026-01-27 23:02:51 INFO  [1819b23c] c.s.c.s.i.s.InternDashboardServiceImpl - Intern Dashboard Stats | internId=8 | total=2 | submitted=2 | reviewed=0 | progress=100%
+2026-01-27 23:02:51 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/dashboard/stats] took 13 ms
+2026-01-27 23:26:41 INFO  [95578b97] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 23:26:41 INFO  [95578b97] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 23:26:42 WARN  [] c.s.c.s.config.ApiTimingFilter - SLOW API [GET /api/intern/profile] took 1056 ms
+2026-01-27 23:26:42 INFO  [560d8587] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 23:26:42 INFO  [560d8587] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 23:26:42 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 61 ms
+2026-01-27 23:26:42 INFO  [d0f51ae2] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/dashboard/stats
+2026-01-27 23:26:42 INFO  [198f1776] c.s.c.s.config.RequestIdFilter - Request started: GET /api/auth/me
+2026-01-27 23:26:42 INFO  [d0f51ae2] c.s.c.s.i.s.InternDashboardServiceImpl - Intern Dashboard Stats | internId=8 | total=2 | submitted=2 | reviewed=0 | progress=100%
+2026-01-27 23:26:42 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/auth/me] took 89 ms
+2026-01-27 23:26:42 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/dashboard/stats] took 113 ms
+2026-01-27 23:26:42 INFO  [4529b8c6] c.s.c.s.config.RequestIdFilter - Request started: GET /api/auth/me
+2026-01-27 23:26:42 INFO  [f2997aa6] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/dashboard/stats
+2026-01-27 23:26:42 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/auth/me] took 16 ms
+2026-01-27 23:26:42 INFO  [f2997aa6] c.s.c.s.i.s.InternDashboardServiceImpl - Intern Dashboard Stats | internId=8 | total=2 | submitted=2 | reviewed=0 | progress=100%
+2026-01-27 23:26:42 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/dashboard/stats] took 32 ms
+2026-01-27 23:26:57 INFO  [9c9d3cf9] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 23:26:57 INFO  [9c9d3cf9] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 23:26:57 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 14 ms
+2026-01-27 23:26:57 INFO  [516d7ddc] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 23:26:57 INFO  [516d7ddc] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 23:26:57 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 12 ms
+2026-01-27 23:26:57 INFO  [4224cfcc] c.s.c.s.config.RequestIdFilter - Request started: GET /api/auth/me
+2026-01-27 23:26:57 INFO  [0597048e] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/dashboard/stats
+2026-01-27 23:26:57 INFO  [0597048e] c.s.c.s.i.s.InternDashboardServiceImpl - Intern Dashboard Stats | internId=8 | total=2 | submitted=2 | reviewed=0 | progress=100%
+2026-01-27 23:26:57 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/dashboard/stats] took 31 ms
+2026-01-27 23:26:57 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/auth/me] took 54 ms
+2026-01-27 23:26:57 INFO  [83158303] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/dashboard/stats
+2026-01-27 23:26:57 INFO  [b4ef17dd] c.s.c.s.config.RequestIdFilter - Request started: GET /api/auth/me
+2026-01-27 23:26:57 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/auth/me] took 13 ms
+2026-01-27 23:26:57 INFO  [83158303] c.s.c.s.i.s.InternDashboardServiceImpl - Intern Dashboard Stats | internId=8 | total=2 | submitted=2 | reviewed=0 | progress=100%
+2026-01-27 23:26:57 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/dashboard/stats] took 20 ms
+2026-01-27 23:26:59 INFO  [10a81ac2] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 23:26:59 INFO  [10a81ac2] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 23:26:59 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 18 ms
+2026-01-27 23:26:59 INFO  [31c74a4b] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 23:26:59 INFO  [31c74a4b] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 23:26:59 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 15 ms
+2026-01-27 23:26:59 INFO  [105fdfd1] c.s.c.s.config.RequestIdFilter - Request started: GET /api/auth/me
+2026-01-27 23:26:59 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/auth/me] took 13 ms
+2026-01-27 23:26:59 INFO  [0e5659ce] c.s.c.s.config.RequestIdFilter - Request started: GET /api/auth/me
+2026-01-27 23:26:59 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/auth/me] took 16 ms
+2026-01-27 23:27:00 INFO  [fe8e6d14] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 23:27:00 INFO  [fe8e6d14] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 23:27:00 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 9 ms
+2026-01-27 23:27:00 INFO  [4d7745de] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 23:27:00 INFO  [4d7745de] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 23:27:00 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 11 ms
+2026-01-27 23:27:00 INFO  [e8517c24] c.s.c.s.config.RequestIdFilter - Request started: GET /api/auth/me
+2026-01-27 23:27:00 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/auth/me] took 33 ms
+2026-01-27 23:27:00 INFO  [25a70e19] c.s.c.s.config.RequestIdFilter - Request started: GET /api/auth/me
+2026-01-27 23:27:00 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/auth/me] took 13 ms
+2026-01-27 23:27:01 INFO  [262427e3] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 23:27:01 INFO  [262427e3] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 23:27:01 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 9 ms
+2026-01-27 23:27:01 INFO  [9ec71df6] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 23:27:01 INFO  [9ec71df6] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 23:27:01 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 9 ms
+2026-01-27 23:27:01 INFO  [7bc9260a] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/dashboard/stats
+2026-01-27 23:27:01 INFO  [246b7255] c.s.c.s.config.RequestIdFilter - Request started: GET /api/auth/me
+2026-01-27 23:27:01 INFO  [7bc9260a] c.s.c.s.i.s.InternDashboardServiceImpl - Intern Dashboard Stats | internId=8 | total=2 | submitted=2 | reviewed=0 | progress=100%
+2026-01-27 23:27:01 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/dashboard/stats] took 37 ms
+2026-01-27 23:27:01 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/auth/me] took 34 ms
+2026-01-27 23:27:02 INFO  [8bbda705] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/dashboard/stats
+2026-01-27 23:27:02 INFO  [c4a2a595] c.s.c.s.config.RequestIdFilter - Request started: GET /api/auth/me
+2026-01-27 23:27:02 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/auth/me] took 10 ms
+2026-01-27 23:27:02 INFO  [8bbda705] c.s.c.s.i.s.InternDashboardServiceImpl - Intern Dashboard Stats | internId=8 | total=2 | submitted=2 | reviewed=0 | progress=100%
+2026-01-27 23:27:02 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/dashboard/stats] took 15 ms
+2026-01-27 23:28:26 INFO  [d48d1473] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 23:28:26 INFO  [d48d1473] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 23:28:26 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 237 ms
+2026-01-27 23:28:26 INFO  [b1f68908] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 23:28:26 INFO  [f323f344] c.s.c.s.config.RequestIdFilter - Request started: GET /api/auth/me
+2026-01-27 23:28:26 INFO  [4cff9dd0] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/dashboard/stats
+2026-01-27 23:28:26 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/auth/me] took 12 ms
+2026-01-27 23:28:26 INFO  [4cff9dd0] c.s.c.s.i.s.InternDashboardServiceImpl - Intern Dashboard Stats | internId=8 | total=2 | submitted=2 | reviewed=0 | progress=100%
+2026-01-27 23:28:26 INFO  [7d11331f] c.s.c.s.config.RequestIdFilter - Request started: GET /api/auth/me
+2026-01-27 23:28:26 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/dashboard/stats] took 31 ms
+2026-01-27 23:28:26 INFO  [b1f68908] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 23:28:26 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/auth/me] took 8 ms
+2026-01-27 23:28:26 INFO  [cb754db4] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/dashboard/stats
+2026-01-27 23:28:26 INFO  [cb754db4] c.s.c.s.i.s.InternDashboardServiceImpl - Intern Dashboard Stats | internId=8 | total=2 | submitted=2 | reviewed=0 | progress=100%
+2026-01-27 23:28:26 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/dashboard/stats] took 27 ms
+2026-01-27 23:28:26 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 242 ms
+2026-01-27 23:40:48 INFO  [1ee2b719] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 23:40:48 INFO  [1ee2b719] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 23:40:48 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 484 ms
+2026-01-27 23:40:48 INFO  [0611b1c0] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 23:40:48 INFO  [0611b1c0] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 23:40:49 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 17 ms
+2026-01-27 23:40:49 INFO  [e29a1c82] c.s.c.s.config.RequestIdFilter - Request started: GET /api/auth/me
+2026-01-27 23:40:49 INFO  [a5f4c875] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/dashboard/stats
+2026-01-27 23:40:49 INFO  [a5f4c875] c.s.c.s.i.s.InternDashboardServiceImpl - Intern Dashboard Stats | internId=8 | total=2 | submitted=2 | reviewed=0 | progress=100%
+2026-01-27 23:40:49 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/dashboard/stats] took 45 ms
+2026-01-27 23:40:49 INFO  [8ecca51f] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/dashboard/stats
+2026-01-27 23:40:49 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/auth/me] took 95 ms
+2026-01-27 23:40:49 INFO  [8ecca51f] c.s.c.s.i.s.InternDashboardServiceImpl - Intern Dashboard Stats | internId=8 | total=2 | submitted=2 | reviewed=0 | progress=100%
+2026-01-27 23:40:49 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/dashboard/stats] took 20 ms
+2026-01-27 23:40:49 INFO  [fbba4bf8] c.s.c.s.config.RequestIdFilter - Request started: GET /api/auth/me
+2026-01-27 23:40:49 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/auth/me] took 10 ms
+2026-01-27 23:44:46 INFO  [12168bd5] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 23:44:46 INFO  [12168bd5] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 23:44:47 WARN  [] c.s.c.s.config.ApiTimingFilter - SLOW API [GET /api/intern/profile] took 548 ms
+2026-01-27 23:44:47 INFO  [8e09a916] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-27 23:44:47 INFO  [8e09a916] c.s.c.s.i.s.InternProfileServiceImpl - Fetching intern profile for internId=8
+2026-01-27 23:44:47 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 30 ms
+2026-01-27 23:44:47 INFO  [f521c1e8] c.s.c.s.config.RequestIdFilter - Request started: GET /api/auth/me
+2026-01-27 23:44:47 INFO  [adbe4e32] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/dashboard/stats
+2026-01-27 23:44:47 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/auth/me] took 44 ms
+2026-01-27 23:44:47 INFO  [e629fa28] c.s.c.s.config.RequestIdFilter - Request started: GET /api/auth/me
+2026-01-27 23:44:47 INFO  [adbe4e32] c.s.c.s.i.s.InternDashboardServiceImpl - Intern Dashboard Stats | internId=8 | total=2 | submitted=2 | reviewed=0 | progress=100%
+2026-01-27 23:44:47 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/auth/me] took 30 ms
+2026-01-27 23:44:47 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/dashboard/stats] took 121 ms
+2026-01-27 23:44:47 INFO  [0053cdb8] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/dashboard/stats
+2026-01-27 23:44:47 INFO  [0053cdb8] c.s.c.s.i.s.InternDashboardServiceImpl - Intern Dashboard Stats | internId=8 | total=2 | submitted=2 | reviewed=0 | progress=100%
+2026-01-27 23:44:47 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/dashboard/stats] took 40 ms

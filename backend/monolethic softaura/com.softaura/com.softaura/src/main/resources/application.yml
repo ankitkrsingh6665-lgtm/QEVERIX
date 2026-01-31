@@ -21,3 +21,7 @@ spring:
 
 jwt:
   secret: THIS_IS_A_256_BIT_SECRET_KEY_FOR_JWT_SHOULD_BE_32_CHAR
+
+openai:
+  api-key: sk-PASTE_YOUR_OPENAI_KEY_HERE
+

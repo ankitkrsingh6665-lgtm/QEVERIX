@@ -7,7 +7,13 @@ import lombok.*;
 import java.time.LocalDateTime;
 
 @Entity
-@Table(name = "tasks")
+@Table(
+        name = "tasks",
+        indexes = {
+                @Index(name = "idx_tasks_domain", columnList = "domain"),
+                @Index(name = "idx_tasks_created_at", columnList = "created_at")
+        }
+)
 @Getter
 @Setter
 @NoArgsConstructor
@@ -20,27 +26,29 @@ public class Task {
     private Long id;
 
     // Task title shown in dashboard
-    @Column(nullable = false)
+    @Column(nullable = false, length = 150)
     private String title;
 
     // Detailed task description
     @Column(columnDefinition = "TEXT")
     private String description;
 
-    // Domain of task (Frontend, Backend etc.)
+    // Domain of task (Frontend, Backend, DevOps etc.)
     @Enumerated(EnumType.STRING)
-    @Column(nullable = false)
+    @Column(nullable = false, length = 30)
     private TaskDomain domain;
 
     // Task deadline
+    @Column(name = "deadline")
     private LocalDateTime deadline;
 
     // Admin created timestamp
-    @Column(nullable = false, updatable = false)
+    @Column(name = "created_at", nullable = false, updatable = false)
     private LocalDateTime createdAt;
 
+    // 🔐 Ensure consistency
     @PrePersist
-    public void onCreate() {
+    protected void onCreate() {
         this.createdAt = LocalDateTime.now();
     }
 }
