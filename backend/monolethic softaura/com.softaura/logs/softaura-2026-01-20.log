@@ -1,0 +1,991 @@
+2026-01-20 14:06:54 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+2026-01-20 14:06:54 INFO  c.softaura.com.softaura.Application - Starting Application using Java 24 with PID 31384 (D:\monolethic softaura\com.softaura\com.softaura\target\classes started by HP in D:\monolethic softaura\com.softaura)
+2026-01-20 14:06:54 DEBUG c.softaura.com.softaura.Application - Running with Spring Boot v4.0.1, Spring v7.0.2
+2026-01-20 14:06:54 INFO  c.softaura.com.softaura.Application - No active profile set, falling back to 1 default profile: "default"
+2026-01-20 14:06:56 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-01-20 14:06:56 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 45 ms. Found 1 JPA repository interface.
+2026-01-20 14:06:56 INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8082 (http)
+2026-01-20 14:06:57 INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8082"]
+2026-01-20 14:06:57 INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-01-20 14:06:57 INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.15]
+2026-01-20 14:06:57 INFO  o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 2082 ms
+2026-01-20 14:06:57 INFO  org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-01-20 14:06:57 INFO  org.hibernate.orm.core - HHH000001: Hibernate ORM core version 7.2.0.Final
+2026-01-20 14:06:58 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-01-20 14:06:58 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-01-20 14:06:58 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@4e030feb
+2026-01-20 14:06:58 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-01-20 14:06:58 WARN  org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-01-20 14:06:58 INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/softaura_auth]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 18.0
+	Default catalog/schema: softaura_auth/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-01-20 14:06:59 INFO  org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-01-20 14:06:59 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-01-20 14:06:59 INFO  o.s.d.j.r.q.QueryEnhancerFactories - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-01-20 14:06:59 WARN  o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-01-20 14:06:59 WARN  o.s.b.s.a.UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: bd872150-9bc7-4e48-83a4-1bfc6a80e551
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-01-20 14:06:59 INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-01-20 14:07:00 INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8082"]
+2026-01-20 14:07:00 INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8082 (http) with context path '/'
+2026-01-20 14:07:00 INFO  c.softaura.com.softaura.Application - Started Application in 6.359 seconds (process running for 6.962)
+2026-01-20 14:33:37 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-01-20 14:33:37 INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-01-20 14:33:37 INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 143 ms
+2026-01-20 14:33:40 WARN  c.s.c.s.c.GlobalExceptionHandler - Business exception: Email already registered
+2026-01-20 14:35:33 INFO  o.s.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-01-20 14:35:34 INFO  o.s.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-01-20 14:35:34 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-01-20 14:35:34 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-01-20 14:35:34 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-01-20 14:35:43 INFO  [] o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+2026-01-20 14:35:43 INFO  [] c.softaura.com.softaura.Application - Starting Application using Java 24 with PID 25916 (D:\monolethic softaura\com.softaura\com.softaura\target\classes started by HP in D:\monolethic softaura\com.softaura)
+2026-01-20 14:35:43 DEBUG [] c.softaura.com.softaura.Application - Running with Spring Boot v4.0.1, Spring v7.0.2
+2026-01-20 14:35:43 INFO  [] c.softaura.com.softaura.Application - No active profile set, falling back to 1 default profile: "default"
+2026-01-20 14:35:46 INFO  [] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-01-20 14:35:46 INFO  [] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 156 ms. Found 1 JPA repository interface.
+2026-01-20 14:35:48 INFO  [] o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8082 (http)
+2026-01-20 14:35:48 INFO  [] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8082"]
+2026-01-20 14:35:48 INFO  [] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-01-20 14:35:48 INFO  [] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.15]
+2026-01-20 14:35:48 INFO  [] o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 5211 ms
+2026-01-20 14:35:49 INFO  [] org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-01-20 14:35:50 INFO  [] org.hibernate.orm.core - HHH000001: Hibernate ORM core version 7.2.0.Final
+2026-01-20 14:35:52 INFO  [] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-01-20 14:35:52 INFO  [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-01-20 14:35:53 INFO  [] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@3b42b729
+2026-01-20 14:35:53 INFO  [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-01-20 14:35:53 WARN  [] org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-01-20 14:35:53 INFO  [] o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/softaura_auth]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 18.0
+	Default catalog/schema: softaura_auth/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-01-20 14:35:56 INFO  [] org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-01-20 14:35:56 INFO  [] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-01-20 14:35:56 INFO  [] o.s.d.j.r.q.QueryEnhancerFactories - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-01-20 14:35:57 WARN  [] o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-01-20 14:35:57 WARN  [] o.s.b.s.a.UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: 7112774e-f5ee-4cae-9439-822747752162
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-01-20 14:35:57 INFO  [] o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-01-20 14:35:59 INFO  [] o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8082"]
+2026-01-20 14:35:59 INFO  [] o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8082 (http) with context path '/'
+2026-01-20 14:35:59 INFO  [] c.softaura.com.softaura.Application - Started Application in 17.657 seconds (process running for 18.337)
+2026-01-20 14:39:02 INFO  [] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-01-20 14:39:02 INFO  [] o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-01-20 14:39:02 INFO  [] o.s.web.servlet.DispatcherServlet - Completed initialization in 99 ms
+2026-01-20 14:39:02 INFO  [966ea88e] c.s.c.s.config.RequestIdFilter - Request started: POST /api/auth/signup
+2026-01-20 14:39:03 DEBUG [966ea88e] c.s.c.s.a.controller.AuthController - Signup API hit for email=ankitsingh@gmail.com
+2026-01-20 14:39:03 INFO  [966ea88e] c.s.c.s.auth.service.AuthServiceImpl - Signup request received for email=ankitsingh@gmail.com
+2026-01-20 14:39:05 WARN  [966ea88e] c.s.c.s.auth.service.AuthServiceImpl - Signup failed - email already exists: ankitsingh@gmail.com
+2026-01-20 14:39:05 WARN  [966ea88e] c.s.c.s.c.GlobalExceptionHandler - Business exception: Email already registered
+2026-01-20 14:42:30 INFO  [23706f50] c.s.c.s.config.RequestIdFilter - Request started: POST /api/auth/signup
+2026-01-20 14:42:30 DEBUG [23706f50] c.s.c.s.a.controller.AuthController - Signup API hit for email=ankitsingh12@gmail.com
+2026-01-20 14:42:30 INFO  [23706f50] c.s.c.s.auth.service.AuthServiceImpl - Signup request received for email=ankitsingh12@gmail.com
+2026-01-20 14:42:32 INFO  [23706f50] c.s.c.s.auth.service.AuthServiceImpl - Intern signup successful for email=ankitsingh12@gmail.com
+2026-01-20 15:01:24 INFO  [] o.s.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-01-20 15:01:24 INFO  [] o.s.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-01-20 15:01:24 INFO  [] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-01-20 15:01:24 INFO  [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-01-20 15:01:24 INFO  [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-01-20 15:01:39 INFO  [] o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+2026-01-20 15:01:39 INFO  [] c.softaura.com.softaura.Application - Starting Application using Java 24 with PID 10660 (D:\monolethic softaura\com.softaura\com.softaura\target\classes started by HP in D:\monolethic softaura\com.softaura)
+2026-01-20 15:01:39 DEBUG [] c.softaura.com.softaura.Application - Running with Spring Boot v4.0.1, Spring v7.0.2
+2026-01-20 15:01:39 INFO  [] c.softaura.com.softaura.Application - No active profile set, falling back to 1 default profile: "default"
+2026-01-20 15:01:42 INFO  [] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-01-20 15:01:43 INFO  [] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 136 ms. Found 1 JPA repository interface.
+2026-01-20 15:01:45 INFO  [] o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8082 (http)
+2026-01-20 15:01:45 INFO  [] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8082"]
+2026-01-20 15:01:45 INFO  [] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-01-20 15:01:45 INFO  [] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.15]
+2026-01-20 15:01:45 INFO  [] o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 5743 ms
+2026-01-20 15:01:46 INFO  [] org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-01-20 15:01:46 INFO  [] org.hibernate.orm.core - HHH000001: Hibernate ORM core version 7.2.0.Final
+2026-01-20 15:01:48 INFO  [] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-01-20 15:01:48 INFO  [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-01-20 15:01:48 INFO  [] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@4caf875c
+2026-01-20 15:01:48 INFO  [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-01-20 15:01:48 WARN  [] org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-01-20 15:01:48 INFO  [] o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/softaura_auth]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 18.0
+	Default catalog/schema: softaura_auth/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-01-20 15:01:51 INFO  [] org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-01-20 15:01:51 INFO  [] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-01-20 15:01:51 INFO  [] o.s.d.j.r.q.QueryEnhancerFactories - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-01-20 15:01:51 WARN  [] o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-01-20 15:01:51 WARN  [] o.s.b.s.a.UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: 9d241fa9-0cfe-4af8-bfc4-4fd6a393c1e6
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-01-20 15:01:51 INFO  [] o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-01-20 15:01:52 INFO  [] o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8082"]
+2026-01-20 15:01:52 INFO  [] o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8082 (http) with context path '/'
+2026-01-20 15:01:52 INFO  [] c.softaura.com.softaura.Application - Started Application in 16.567 seconds (process running for 17.756)
+2026-01-20 15:04:03 INFO  [] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-01-20 15:04:03 INFO  [] o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-01-20 15:04:03 INFO  [] o.s.web.servlet.DispatcherServlet - Completed initialization in 132 ms
+2026-01-20 15:04:04 INFO  [0e020e99] c.s.c.s.config.RequestIdFilter - Request started: POST /api/auth/signup
+2026-01-20 15:04:04 DEBUG [0e020e99] c.s.c.s.a.controller.AuthController - Signup API hit for email=ankit@test.com
+2026-01-20 15:04:04 INFO  [0e020e99] c.s.c.s.auth.service.AuthServiceImpl - Signup request received for email=ankit@test.com
+2026-01-20 15:04:06 WARN  [0e020e99] c.s.c.s.auth.service.AuthServiceImpl - Signup failed - email already exists: ankit@test.com
+2026-01-20 15:04:06 WARN  [0e020e99] c.s.c.s.c.e.GlobalExceptionHandler - Business exception: Email already registered
+2026-01-20 15:04:11 INFO  [6e88d070] c.s.c.s.config.RequestIdFilter - Request started: POST /api/auth/signup
+2026-01-20 15:04:11 DEBUG [6e88d070] c.s.c.s.a.controller.AuthController - Signup API hit for email=ankit@test.com
+2026-01-20 15:04:11 INFO  [6e88d070] c.s.c.s.auth.service.AuthServiceImpl - Signup request received for email=ankit@test.com
+2026-01-20 15:04:11 WARN  [6e88d070] c.s.c.s.auth.service.AuthServiceImpl - Signup failed - email already exists: ankit@test.com
+2026-01-20 15:04:11 WARN  [6e88d070] c.s.c.s.c.e.GlobalExceptionHandler - Business exception: Email already registered
+2026-01-20 15:05:25 INFO  [9ecca495] c.s.c.s.config.RequestIdFilter - Request started: POST /api/auth/login
+2026-01-20 15:05:25 INFO  [9ecca495] c.s.c.s.auth.service.AuthServiceImpl - Login attempt for email=ankit@test.com
+2026-01-20 15:05:26 INFO  [9ecca495] c.s.c.s.auth.service.AuthServiceImpl - Login successful for email=ankit@test.com
+2026-01-20 15:19:19 INFO  [] o.s.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-01-20 15:19:19 INFO  [] o.s.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-01-20 15:19:20 INFO  [] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-01-20 15:19:20 INFO  [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-01-20 15:19:20 INFO  [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-01-20 15:19:36 INFO  [] o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+2026-01-20 15:19:36 INFO  [] c.softaura.com.softaura.Application - Starting Application using Java 24 with PID 18600 (D:\monolethic softaura\com.softaura\com.softaura\target\classes started by HP in D:\monolethic softaura\com.softaura)
+2026-01-20 15:19:36 DEBUG [] c.softaura.com.softaura.Application - Running with Spring Boot v4.0.1, Spring v7.0.2
+2026-01-20 15:19:36 INFO  [] c.softaura.com.softaura.Application - No active profile set, falling back to 1 default profile: "default"
+2026-01-20 15:19:38 INFO  [] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-01-20 15:19:38 INFO  [] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 51 ms. Found 1 JPA repository interface.
+2026-01-20 15:19:39 INFO  [] o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8082 (http)
+2026-01-20 15:19:39 INFO  [] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8082"]
+2026-01-20 15:19:39 INFO  [] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-01-20 15:19:39 INFO  [] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.15]
+2026-01-20 15:19:39 INFO  [] o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 2690 ms
+2026-01-20 15:19:39 INFO  [] org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-01-20 15:19:40 INFO  [] org.hibernate.orm.core - HHH000001: Hibernate ORM core version 7.2.0.Final
+2026-01-20 15:19:40 INFO  [] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-01-20 15:19:40 INFO  [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-01-20 15:19:41 INFO  [] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@303fbc4
+2026-01-20 15:19:41 INFO  [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-01-20 15:19:41 WARN  [] org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-01-20 15:19:41 INFO  [] o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/softaura_auth]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 18.0
+	Default catalog/schema: softaura_auth/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-01-20 15:19:42 INFO  [] org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-01-20 15:19:42 INFO  [] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-01-20 15:19:42 INFO  [] o.s.d.j.r.q.QueryEnhancerFactories - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-01-20 15:19:43 WARN  [] o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-01-20 15:19:43 WARN  [] o.s.b.s.a.UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: 40f702af-48a2-465d-a891-22f1ee5df353
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-01-20 15:19:43 INFO  [] o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-01-20 15:19:43 INFO  [] o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8082"]
+2026-01-20 15:19:43 INFO  [] o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8082 (http) with context path '/'
+2026-01-20 15:19:43 INFO  [] c.softaura.com.softaura.Application - Started Application in 10.432 seconds (process running for 11.676)
+2026-01-20 15:19:59 INFO  [] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-01-20 15:19:59 INFO  [] o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-01-20 15:19:59 INFO  [] o.s.web.servlet.DispatcherServlet - Completed initialization in 8 ms
+2026-01-20 15:19:59 INFO  [6bac53c6] c.s.c.s.config.RequestIdFilter - Request started: POST /api/auth/login
+2026-01-20 15:19:59 INFO  [6bac53c6] c.s.c.s.auth.service.AuthServiceImpl - Login attempt for email=ankit@test.com
+2026-01-20 15:20:01 INFO  [6bac53c6] c.s.c.s.auth.service.AuthServiceImpl - Login successful for email=ankit@test.com
+2026-01-20 15:20:01 WARN  [] c.s.c.s.config.ApiTimingFilter - SLOW API [POST /api/auth/login] took 2407 ms
+2026-01-20 15:42:33 INFO  [] o.s.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-01-20 15:42:33 INFO  [] o.s.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-01-20 15:42:33 INFO  [] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-01-20 15:42:33 INFO  [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-01-20 15:42:33 INFO  [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-01-20 15:42:44 INFO  [] o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+2026-01-20 15:42:44 INFO  [] c.softaura.com.softaura.Application - Starting Application using Java 24 with PID 10552 (D:\monolethic softaura\com.softaura\com.softaura\target\classes started by HP in D:\monolethic softaura\com.softaura)
+2026-01-20 15:42:44 DEBUG [] c.softaura.com.softaura.Application - Running with Spring Boot v4.0.1, Spring v7.0.2
+2026-01-20 15:42:44 INFO  [] c.softaura.com.softaura.Application - No active profile set, falling back to 1 default profile: "default"
+2026-01-20 15:42:45 INFO  [] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-01-20 15:42:45 INFO  [] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 45 ms. Found 1 JPA repository interface.
+2026-01-20 15:42:46 INFO  [] o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8082 (http)
+2026-01-20 15:42:46 INFO  [] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8082"]
+2026-01-20 15:42:46 INFO  [] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-01-20 15:42:46 INFO  [] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.15]
+2026-01-20 15:42:46 INFO  [] o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 2006 ms
+2026-01-20 15:42:46 INFO  [] org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-01-20 15:42:46 INFO  [] org.hibernate.orm.core - HHH000001: Hibernate ORM core version 7.2.0.Final
+2026-01-20 15:42:46 INFO  [] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-01-20 15:42:46 INFO  [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-01-20 15:42:47 INFO  [] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@77ec9fdb
+2026-01-20 15:42:47 INFO  [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-01-20 15:42:47 WARN  [] org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-01-20 15:42:47 INFO  [] o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/softaura_auth]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 18.0
+	Default catalog/schema: softaura_auth/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-01-20 15:42:49 INFO  [] org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-01-20 15:42:49 INFO  [] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-01-20 15:42:49 INFO  [] o.s.d.j.r.q.QueryEnhancerFactories - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-01-20 15:42:49 WARN  [] o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-01-20 15:42:49 WARN  [] o.s.b.s.a.UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: bb11836f-707e-4feb-8fc2-d2318a3afd87
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-01-20 15:42:50 INFO  [] o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-01-20 15:42:50 INFO  [] o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8082"]
+2026-01-20 15:42:50 INFO  [] o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8082 (http) with context path '/'
+2026-01-20 15:42:50 INFO  [] c.softaura.com.softaura.Application - Started Application in 7.414 seconds (process running for 8.443)
+2026-01-20 16:03:54 INFO  [] o.s.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-01-20 16:03:54 INFO  [] o.s.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-01-20 16:03:54 INFO  [] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-01-20 16:03:55 INFO  [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-01-20 16:03:55 INFO  [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-01-20 16:04:05 INFO  [] o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+2026-01-20 16:04:05 INFO  [] c.softaura.com.softaura.Application - Starting Application using Java 24 with PID 16120 (D:\monolethic softaura\com.softaura\com.softaura\target\classes started by HP in D:\monolethic softaura\com.softaura)
+2026-01-20 16:04:05 DEBUG [] c.softaura.com.softaura.Application - Running with Spring Boot v4.0.1, Spring v7.0.2
+2026-01-20 16:04:05 INFO  [] c.softaura.com.softaura.Application - No active profile set, falling back to 1 default profile: "default"
+2026-01-20 16:04:07 INFO  [] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-01-20 16:04:07 INFO  [] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 72 ms. Found 1 JPA repository interface.
+2026-01-20 16:04:07 INFO  [] o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8082 (http)
+2026-01-20 16:04:07 INFO  [] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8082"]
+2026-01-20 16:04:07 INFO  [] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-01-20 16:04:07 INFO  [] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.15]
+2026-01-20 16:04:07 INFO  [] o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 1954 ms
+2026-01-20 16:04:08 INFO  [] org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-01-20 16:04:08 INFO  [] org.hibernate.orm.core - HHH000001: Hibernate ORM core version 7.2.0.Final
+2026-01-20 16:04:09 INFO  [] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-01-20 16:04:09 INFO  [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-01-20 16:04:09 INFO  [] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@24842b8e
+2026-01-20 16:04:09 INFO  [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-01-20 16:04:09 WARN  [] org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-01-20 16:04:09 INFO  [] o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/softaura_auth]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 18.0
+	Default catalog/schema: softaura_auth/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-01-20 16:04:10 INFO  [] org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-01-20 16:04:10 INFO  [] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-01-20 16:04:10 INFO  [] o.s.d.j.r.q.QueryEnhancerFactories - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-01-20 16:04:11 WARN  [] o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-01-20 16:04:11 WARN  [] o.s.b.s.a.UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: 337a86a5-1239-4620-a575-add926e98971
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-01-20 16:04:11 INFO  [] o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-01-20 16:04:11 INFO  [] o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8082"]
+2026-01-20 16:04:11 INFO  [] o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8082 (http) with context path '/'
+2026-01-20 16:04:11 INFO  [] c.softaura.com.softaura.Application - Started Application in 6.872 seconds (process running for 7.737)
+2026-01-20 16:04:20 INFO  [] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-01-20 16:04:20 INFO  [] o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-01-20 16:04:20 INFO  [] o.s.web.servlet.DispatcherServlet - Completed initialization in 3 ms
+2026-01-20 16:04:20 INFO  [9b118b9d] c.s.c.s.config.RequestIdFilter - Request started: POST /api/auth/login
+2026-01-20 16:04:20 INFO  [9b118b9d] c.s.c.s.auth.service.AuthServiceImpl - Login attempt for email=ankit@test.com
+2026-01-20 16:04:23 INFO  [9b118b9d] c.s.c.s.auth.service.AuthServiceImpl - Login successful for email=ankit@test.com
+2026-01-20 16:04:23 WARN  [] c.s.c.s.config.ApiTimingFilter - SLOW API [POST /api/auth/login] took 3368 ms
+2026-01-20 16:18:16 INFO  [40a1a9ac] c.s.c.s.config.RequestIdFilter - Request started: POST /api/auth/signup
+2026-01-20 16:18:20 DEBUG [40a1a9ac] c.s.c.s.a.controller.AuthController - Signup API hit for email=ankit@test.com
+2026-01-20 16:18:20 INFO  [40a1a9ac] c.s.c.s.auth.service.AuthServiceImpl - Signup request received for email=ankit@test.com
+2026-01-20 16:18:22 WARN  [40a1a9ac] c.s.c.s.auth.service.AuthServiceImpl - Signup failed - email already exists: ankit@test.com
+2026-01-20 16:18:22 WARN  [40a1a9ac] c.s.c.s.c.e.GlobalExceptionHandler - Business exception: Email already registered
+2026-01-20 16:18:22 WARN  [] c.s.c.s.config.ApiTimingFilter - SLOW API [POST /api/auth/signup] took 6235 ms
+2026-01-20 16:28:58 INFO  [1d0e1c0b] c.s.c.s.config.RequestIdFilter - Request started: POST /api/auth/signup
+2026-01-20 16:28:58 DEBUG [1d0e1c0b] c.s.c.s.a.controller.AuthController - Signup API hit for email=ankit@test.com
+2026-01-20 16:28:58 INFO  [1d0e1c0b] c.s.c.s.auth.service.AuthServiceImpl - Signup request received for email=ankit@test.com
+2026-01-20 16:28:59 WARN  [1d0e1c0b] c.s.c.s.auth.service.AuthServiceImpl - Signup failed - email already exists: ankit@test.com
+2026-01-20 16:28:59 WARN  [1d0e1c0b] c.s.c.s.c.e.GlobalExceptionHandler - Business exception: Email already registered
+2026-01-20 16:28:59 INFO  [] c.s.c.s.config.ApiTimingFilter - API [POST /api/auth/signup] took 280 ms
+2026-01-20 16:29:30 INFO  [350bdd79] c.s.c.s.config.RequestIdFilter - Request started: POST /api/auth/signup
+2026-01-20 16:29:30 DEBUG [350bdd79] c.s.c.s.a.controller.AuthController - Signup API hit for email=ankit1234@test.com
+2026-01-20 16:29:30 INFO  [350bdd79] c.s.c.s.auth.service.AuthServiceImpl - Signup request received for email=ankit1234@test.com
+2026-01-20 16:29:32 INFO  [350bdd79] c.s.c.s.auth.service.AuthServiceImpl - Intern signup successful for email=ankit1234@test.com
+2026-01-20 16:29:32 WARN  [] c.s.c.s.config.ApiTimingFilter - SLOW API [POST /api/auth/signup] took 1512 ms
+2026-01-20 16:35:09 INFO  [718c5fa5] c.s.c.s.config.RequestIdFilter - Request started: POST /api/auth/login
+2026-01-20 16:35:09 INFO  [718c5fa5] c.s.c.s.auth.service.AuthServiceImpl - Login attempt for email=ankit@test.com
+2026-01-20 16:35:10 INFO  [718c5fa5] c.s.c.s.auth.service.AuthServiceImpl - Login successful for email=ankit@test.com
+2026-01-20 16:35:10 WARN  [] c.s.c.s.config.ApiTimingFilter - SLOW API [POST /api/auth/login] took 1193 ms
+2026-01-20 18:50:11 WARN  [] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2h6m59s932ms62µs600ns).
+2026-01-20 19:05:05 INFO  [] o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+2026-01-20 19:05:05 INFO  [] c.softaura.com.softaura.Application - Starting Application using Java 24 with PID 18772 (D:\monolethic softaura\com.softaura\com.softaura\target\classes started by HP in D:\monolethic softaura\com.softaura)
+2026-01-20 19:05:05 DEBUG [] c.softaura.com.softaura.Application - Running with Spring Boot v4.0.1, Spring v7.0.2
+2026-01-20 19:05:05 INFO  [] c.softaura.com.softaura.Application - No active profile set, falling back to 1 default profile: "default"
+2026-01-20 19:05:07 INFO  [] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-01-20 19:05:07 INFO  [] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 111 ms. Found 1 JPA repository interface.
+2026-01-20 19:05:08 INFO  [] o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8082 (http)
+2026-01-20 19:05:08 INFO  [] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8082"]
+2026-01-20 19:05:08 INFO  [] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-01-20 19:05:08 INFO  [] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.15]
+2026-01-20 19:05:08 INFO  [] o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 3195 ms
+2026-01-20 19:05:09 INFO  [] org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-01-20 19:05:09 INFO  [] org.hibernate.orm.core - HHH000001: Hibernate ORM core version 7.2.0.Final
+2026-01-20 19:05:10 INFO  [] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-01-20 19:05:10 INFO  [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-01-20 19:05:10 INFO  [] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@3d9c8c3c
+2026-01-20 19:05:10 INFO  [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-01-20 19:05:10 WARN  [] org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-01-20 19:05:10 INFO  [] o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/softaura_auth]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 18.0
+	Default catalog/schema: softaura_auth/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-01-20 19:05:12 INFO  [] org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-01-20 19:05:13 INFO  [] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-01-20 19:05:13 INFO  [] o.s.d.j.r.q.QueryEnhancerFactories - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-01-20 19:05:13 WARN  [] o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-01-20 19:05:13 WARN  [] o.s.b.s.a.UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: 8f66d75c-c7fe-4e03-8e2a-bf04f39d719d
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-01-20 19:05:14 INFO  [] o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-01-20 19:05:14 INFO  [] o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8082"]
+2026-01-20 19:05:14 INFO  [] o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8082 (http) with context path '/'
+2026-01-20 19:05:14 INFO  [] c.softaura.com.softaura.Application - Started Application in 10.781 seconds (process running for 26.497)
+2026-01-20 19:05:29 INFO  [] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-01-20 19:05:29 INFO  [] o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-01-20 19:05:29 INFO  [] o.s.web.servlet.DispatcherServlet - Completed initialization in 4 ms
+2026-01-20 19:05:29 INFO  [a9d47587] c.s.c.s.config.RequestIdFilter - Request started: POST /api/auth/login
+2026-01-20 19:05:30 INFO  [a9d47587] c.s.c.s.auth.service.AuthServiceImpl - Login attempt for email=ankit@test.com
+2026-01-20 19:05:35 INFO  [a9d47587] c.s.c.s.auth.service.AuthServiceImpl - Login successful for email=ankit@test.com
+2026-01-20 19:05:35 WARN  [] c.s.c.s.config.ApiTimingFilter - SLOW API [POST /api/auth/login] took 5988 ms
+2026-01-20 19:07:21 INFO  [83d3ed45] c.s.c.s.config.RequestIdFilter - Request started: POST /api/auth/signup
+2026-01-20 19:07:21 DEBUG [83d3ed45] c.s.c.s.a.controller.AuthController - Signup API hit for email=test2@test.com
+2026-01-20 19:07:21 INFO  [83d3ed45] c.s.c.s.auth.service.AuthServiceImpl - Signup request received for email=test2@test.com
+2026-01-20 19:07:23 INFO  [83d3ed45] c.s.c.s.auth.service.AuthServiceImpl - Intern signup successful for email=test2@test.com
+2026-01-20 19:07:23 WARN  [] c.s.c.s.config.ApiTimingFilter - SLOW API [POST /api/auth/signup] took 2314 ms
+2026-01-20 19:07:41 INFO  [6dec03de] c.s.c.s.config.RequestIdFilter - Request started: POST /api/auth/login
+2026-01-20 19:07:41 INFO  [6dec03de] c.s.c.s.auth.service.AuthServiceImpl - Login attempt for email=test2@test.com
+2026-01-20 19:07:42 INFO  [6dec03de] c.s.c.s.auth.service.AuthServiceImpl - Login successful for email=test2@test.com
+2026-01-20 19:07:42 WARN  [] c.s.c.s.config.ApiTimingFilter - SLOW API [POST /api/auth/login] took 978 ms
+2026-01-20 19:20:43 INFO  [] o.s.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-01-20 19:20:43 INFO  [] o.s.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-01-20 19:20:43 INFO  [] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-01-20 19:20:44 INFO  [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-01-20 19:20:44 INFO  [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-01-20 19:20:57 INFO  [] o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+2026-01-20 19:20:57 INFO  [] c.softaura.com.softaura.Application - Starting Application using Java 24 with PID 24796 (D:\monolethic softaura\com.softaura\com.softaura\target\classes started by HP in D:\monolethic softaura\com.softaura)
+2026-01-20 19:20:57 DEBUG [] c.softaura.com.softaura.Application - Running with Spring Boot v4.0.1, Spring v7.0.2
+2026-01-20 19:20:57 INFO  [] c.softaura.com.softaura.Application - No active profile set, falling back to 1 default profile: "default"
+2026-01-20 19:20:59 INFO  [] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-01-20 19:20:59 INFO  [] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 82 ms. Found 1 JPA repository interface.
+2026-01-20 19:21:00 INFO  [] o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8082 (http)
+2026-01-20 19:21:00 INFO  [] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8082"]
+2026-01-20 19:21:00 INFO  [] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-01-20 19:21:00 INFO  [] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.15]
+2026-01-20 19:21:00 INFO  [] o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 2402 ms
+2026-01-20 19:21:00 DEBUG [] c.s.c.s.c.security.JwtAuthFilter - Filter 'jwtAuthFilter' configured for use
+2026-01-20 19:21:00 INFO  [] org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-01-20 19:21:00 INFO  [] org.hibernate.orm.core - HHH000001: Hibernate ORM core version 7.2.0.Final
+2026-01-20 19:21:01 INFO  [] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-01-20 19:21:01 INFO  [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-01-20 19:21:01 INFO  [] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@9d2af36
+2026-01-20 19:21:01 INFO  [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-01-20 19:21:01 WARN  [] org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-01-20 19:21:01 INFO  [] o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/softaura_auth]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 18.0
+	Default catalog/schema: softaura_auth/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-01-20 19:21:03 INFO  [] org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-01-20 19:21:03 INFO  [] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-01-20 19:21:03 INFO  [] o.s.d.j.r.q.QueryEnhancerFactories - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-01-20 19:21:03 WARN  [] o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-01-20 19:21:03 WARN  [] o.s.b.s.a.UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: 412b8704-81ed-4cde-9b94-369eb2adb114
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-01-20 19:21:03 INFO  [] o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-01-20 19:21:04 INFO  [] o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8082"]
+2026-01-20 19:21:04 INFO  [] o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8082 (http) with context path '/'
+2026-01-20 19:21:04 INFO  [] c.softaura.com.softaura.Application - Started Application in 7.541 seconds (process running for 8.259)
+2026-01-20 19:21:17 INFO  [] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-01-20 19:21:17 INFO  [] o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-01-20 19:21:17 INFO  [] o.s.web.servlet.DispatcherServlet - Completed initialization in 4 ms
+2026-01-20 19:21:17 INFO  [229a8c4e] c.s.c.s.config.RequestIdFilter - Request started: POST /api/auth/login
+2026-01-20 19:21:17 INFO  [229a8c4e] c.s.c.s.auth.service.AuthServiceImpl - Login attempt for email=test2@test.com
+2026-01-20 19:21:20 INFO  [229a8c4e] c.s.c.s.auth.service.AuthServiceImpl - Login successful for email=test2@test.com
+2026-01-20 19:21:20 WARN  [] c.s.c.s.config.ApiTimingFilter - SLOW API [POST /api/auth/login] took 3120 ms
+2026-01-20 19:22:11 WARN  [] o.a.c.util.SessionIdGeneratorBase - Creation of SecureRandom instance for session ID generation using [SHA1PRNG] took [230] milliseconds.
+2026-01-20 19:25:49 INFO  [] o.s.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-01-20 19:25:49 INFO  [] o.s.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-01-20 19:25:49 INFO  [] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-01-20 19:25:49 INFO  [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-01-20 19:25:49 INFO  [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-01-20 19:25:54 INFO  [] o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+2026-01-20 19:25:54 INFO  [] c.softaura.com.softaura.Application - Starting Application using Java 24 with PID 16560 (D:\monolethic softaura\com.softaura\com.softaura\target\classes started by HP in D:\monolethic softaura\com.softaura)
+2026-01-20 19:25:54 DEBUG [] c.softaura.com.softaura.Application - Running with Spring Boot v4.0.1, Spring v7.0.2
+2026-01-20 19:25:54 INFO  [] c.softaura.com.softaura.Application - No active profile set, falling back to 1 default profile: "default"
+2026-01-20 19:25:55 INFO  [] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-01-20 19:25:55 INFO  [] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 58 ms. Found 1 JPA repository interface.
+2026-01-20 19:25:56 INFO  [] o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8082 (http)
+2026-01-20 19:25:56 INFO  [] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8082"]
+2026-01-20 19:25:56 INFO  [] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-01-20 19:25:56 INFO  [] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.15]
+2026-01-20 19:25:56 INFO  [] o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 2190 ms
+2026-01-20 19:25:56 DEBUG [] c.s.c.s.c.security.JwtAuthFilter - Filter 'jwtAuthFilter' configured for use
+2026-01-20 19:25:56 INFO  [] org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-01-20 19:25:56 INFO  [] org.hibernate.orm.core - HHH000001: Hibernate ORM core version 7.2.0.Final
+2026-01-20 19:25:57 INFO  [] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-01-20 19:25:57 INFO  [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-01-20 19:25:58 INFO  [] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@9d2af36
+2026-01-20 19:25:58 INFO  [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-01-20 19:25:58 WARN  [] org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-01-20 19:25:58 INFO  [] o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/softaura_auth]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 18.0
+	Default catalog/schema: softaura_auth/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-01-20 19:25:59 INFO  [] org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-01-20 19:25:59 INFO  [] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-01-20 19:26:00 INFO  [] o.s.d.j.r.q.QueryEnhancerFactories - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-01-20 19:26:00 WARN  [] o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-01-20 19:26:00 WARN  [] o.s.b.s.a.UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: 4ae99e31-e20e-471f-9a1b-490ba119d51f
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-01-20 19:26:00 INFO  [] o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-01-20 19:26:01 INFO  [] o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8082"]
+2026-01-20 19:26:01 INFO  [] o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8082 (http) with context path '/'
+2026-01-20 19:26:01 INFO  [] c.softaura.com.softaura.Application - Started Application in 7.783 seconds (process running for 8.67)
+2026-01-20 19:26:23 INFO  [] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-01-20 19:26:23 INFO  [] o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-01-20 19:26:23 INFO  [] o.s.web.servlet.DispatcherServlet - Completed initialization in 5 ms
+2026-01-20 19:27:05 INFO  [59d60ba7] c.s.c.s.config.RequestIdFilter - Request started: POST /api/auth/login
+2026-01-20 19:27:05 INFO  [59d60ba7] c.s.c.s.auth.service.AuthServiceImpl - Login attempt for email=test2@test.com
+2026-01-20 19:27:10 INFO  [59d60ba7] c.s.c.s.auth.service.AuthServiceImpl - Login successful for email=test2@test.com
+2026-01-20 19:27:10 WARN  [] c.s.c.s.config.ApiTimingFilter - SLOW API [POST /api/auth/login] took 5091 ms
+2026-01-20 19:28:10 INFO  [51f0ca0c] c.s.c.s.config.RequestIdFilter - Request started: GET /api/test/secure
+2026-01-20 19:28:10 ERROR [51f0ca0c] c.s.c.s.c.e.GlobalExceptionHandler - Unhandled exception
+org.springframework.web.servlet.resource.NoResourceFoundException: No static resource api/test/secure for request '/api/test/secure'.
+	at org.springframework.web.servlet.resource.ResourceHttpRequestHandler.handleRequest(ResourceHttpRequestHandler.java:527)
+	at org.springframework.web.servlet.mvc.HttpRequestHandlerAdapter.handle(HttpRequestHandlerAdapter.java:50)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1003)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:892)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:622)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:110)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at com.softaura.com.softaura.config.RequestIdFilter.doFilter(RequestIdFilter.java:38)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at com.softaura.com.softaura.config.ApiTimingFilter.doFilter(ApiTimingFilter.java:24)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:108)
+	at org.springframework.security.web.FilterChainProxy.lambda$doFilterInternal$3(FilterChainProxy.java:235)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:371)
+	at org.springframework.security.web.access.intercept.AuthorizationFilter.doFilter(AuthorizationFilter.java:101)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:126)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:120)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:100)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:181)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at com.softaura.com.softaura.config.security.JwtAuthFilter.doFilterInternal(JwtAuthFilter.java:59)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:110)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:96)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at org.springframework.web.filter.CorsFilter.doFilterInternal(CorsFilter.java:91)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90)
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:62)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:237)
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:195)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.ServletRequestPathFilter.doFilter(ServletRequestPathFilter.java:52)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:74)
+	at org.springframework.security.config.annotation.web.configuration.WebSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebSecurityConfiguration.java:317)
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:355)
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:272)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1778)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+	at java.base/java.lang.Thread.run(Thread.java:1447)
+2026-01-20 19:28:10 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/test/secure] took 145 ms
+2026-01-20 19:30:21 INFO  [] o.s.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-01-20 19:30:21 INFO  [] o.s.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-01-20 19:30:21 INFO  [] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-01-20 19:30:22 INFO  [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-01-20 19:30:22 INFO  [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-01-20 19:30:34 INFO  [] o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+2026-01-20 19:30:34 INFO  [] c.softaura.com.softaura.Application - Starting Application using Java 24 with PID 22132 (D:\monolethic softaura\com.softaura\com.softaura\target\classes started by HP in D:\monolethic softaura\com.softaura)
+2026-01-20 19:30:35 DEBUG [] c.softaura.com.softaura.Application - Running with Spring Boot v4.0.1, Spring v7.0.2
+2026-01-20 19:30:35 INFO  [] c.softaura.com.softaura.Application - No active profile set, falling back to 1 default profile: "default"
+2026-01-20 19:30:37 INFO  [] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-01-20 19:30:37 INFO  [] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 160 ms. Found 1 JPA repository interface.
+2026-01-20 19:30:38 INFO  [] o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8082 (http)
+2026-01-20 19:30:38 INFO  [] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8082"]
+2026-01-20 19:30:38 INFO  [] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-01-20 19:30:38 INFO  [] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.15]
+2026-01-20 19:30:38 INFO  [] o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 3694 ms
+2026-01-20 19:30:38 DEBUG [] c.s.c.s.c.security.JwtAuthFilter - Filter 'jwtAuthFilter' configured for use
+2026-01-20 19:30:39 INFO  [] org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-01-20 19:30:39 INFO  [] org.hibernate.orm.core - HHH000001: Hibernate ORM core version 7.2.0.Final
+2026-01-20 19:30:40 INFO  [] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-01-20 19:30:40 INFO  [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-01-20 19:30:40 INFO  [] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@4acc27fd
+2026-01-20 19:30:40 INFO  [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-01-20 19:30:40 WARN  [] org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-01-20 19:30:41 INFO  [] o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/softaura_auth]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 18.0
+	Default catalog/schema: softaura_auth/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-01-20 19:30:42 INFO  [] org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-01-20 19:30:43 INFO  [] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-01-20 19:30:43 INFO  [] o.s.d.j.r.q.QueryEnhancerFactories - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-01-20 19:30:43 WARN  [] o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-01-20 19:30:43 WARN  [] o.s.b.s.a.UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: f69867e6-1477-4f3b-825c-5737a72e4ceb
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-01-20 19:30:43 INFO  [] o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-01-20 19:30:44 INFO  [] o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8082"]
+2026-01-20 19:30:44 INFO  [] o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8082 (http) with context path '/'
+2026-01-20 19:30:44 INFO  [] c.softaura.com.softaura.Application - Started Application in 11.171 seconds (process running for 12.441)
+2026-01-20 19:30:55 INFO  [] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-01-20 19:30:55 INFO  [] o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-01-20 19:30:55 INFO  [] o.s.web.servlet.DispatcherServlet - Completed initialization in 16 ms
+2026-01-20 19:30:56 INFO  [36431769] c.s.c.s.config.RequestIdFilter - Request started: GET /api/test/secure
+2026-01-20 19:30:56 ERROR [36431769] c.s.c.s.c.e.GlobalExceptionHandler - Unhandled exception
+org.springframework.web.servlet.resource.NoResourceFoundException: No static resource api/test/secure for request '/api/test/secure'.
+	at org.springframework.web.servlet.resource.ResourceHttpRequestHandler.handleRequest(ResourceHttpRequestHandler.java:527)
+	at org.springframework.web.servlet.mvc.HttpRequestHandlerAdapter.handle(HttpRequestHandlerAdapter.java:50)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1003)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:892)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:622)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:110)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at com.softaura.com.softaura.config.RequestIdFilter.doFilter(RequestIdFilter.java:38)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at com.softaura.com.softaura.config.ApiTimingFilter.doFilter(ApiTimingFilter.java:24)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:108)
+	at org.springframework.security.web.FilterChainProxy.lambda$doFilterInternal$3(FilterChainProxy.java:235)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:371)
+	at org.springframework.security.web.access.intercept.AuthorizationFilter.doFilter(AuthorizationFilter.java:101)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:126)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:120)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:100)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:181)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at com.softaura.com.softaura.config.security.JwtAuthFilter.doFilterInternal(JwtAuthFilter.java:74)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:110)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:96)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at org.springframework.web.filter.CorsFilter.doFilterInternal(CorsFilter.java:91)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90)
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:62)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:237)
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:195)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.ServletRequestPathFilter.doFilter(ServletRequestPathFilter.java:52)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:74)
+	at org.springframework.security.config.annotation.web.configuration.WebSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebSecurityConfiguration.java:317)
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:355)
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:272)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1778)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+	at java.base/java.lang.Thread.run(Thread.java:1447)
+2026-01-20 19:30:57 WARN  [] c.s.c.s.config.ApiTimingFilter - SLOW API [GET /api/test/secure] took 715 ms
+2026-01-20 19:32:40 INFO  [] o.s.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-01-20 19:32:40 INFO  [] o.s.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-01-20 19:32:40 INFO  [] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-01-20 19:32:40 INFO  [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-01-20 19:32:40 INFO  [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-01-20 19:33:03 INFO  [] o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+2026-01-20 19:33:04 INFO  [] c.softaura.com.softaura.Application - Starting Application using Java 24 with PID 12208 (D:\monolethic softaura\com.softaura\com.softaura\target\classes started by HP in D:\monolethic softaura\com.softaura)
+2026-01-20 19:33:04 DEBUG [] c.softaura.com.softaura.Application - Running with Spring Boot v4.0.1, Spring v7.0.2
+2026-01-20 19:33:04 INFO  [] c.softaura.com.softaura.Application - No active profile set, falling back to 1 default profile: "default"
+2026-01-20 19:33:07 INFO  [] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-01-20 19:33:07 INFO  [] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 85 ms. Found 1 JPA repository interface.
+2026-01-20 19:33:08 INFO  [] o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8082 (http)
+2026-01-20 19:33:08 INFO  [] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8082"]
+2026-01-20 19:33:08 INFO  [] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-01-20 19:33:08 INFO  [] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.15]
+2026-01-20 19:33:08 INFO  [] o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 4629 ms
+2026-01-20 19:33:10 DEBUG [] c.s.c.s.c.security.JwtAuthFilter - Filter 'jwtAuthFilter' configured for use
+2026-01-20 19:33:11 INFO  [] org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-01-20 19:33:11 INFO  [] org.hibernate.orm.core - HHH000001: Hibernate ORM core version 7.2.0.Final
+2026-01-20 19:33:15 INFO  [] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-01-20 19:33:15 INFO  [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-01-20 19:33:16 INFO  [] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@2ba9f743
+2026-01-20 19:33:16 INFO  [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-01-20 19:33:17 WARN  [] org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-01-20 19:33:17 INFO  [] o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/softaura_auth]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 18.0
+	Default catalog/schema: softaura_auth/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-01-20 19:33:21 INFO  [] org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-01-20 19:33:22 INFO  [] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-01-20 19:33:22 INFO  [] o.s.d.j.r.q.QueryEnhancerFactories - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-01-20 19:33:22 WARN  [] o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-01-20 19:33:22 WARN  [] o.s.b.s.a.UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: 234dab89-29bc-49b0-9663-11ca84c4fe01
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-01-20 19:33:22 INFO  [] o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-01-20 19:33:23 INFO  [] o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8082"]
+2026-01-20 19:33:23 INFO  [] o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8082 (http) with context path '/'
+2026-01-20 19:33:23 INFO  [] c.softaura.com.softaura.Application - Started Application in 24.476 seconds (process running for 29.626)
+2026-01-20 19:33:30 INFO  [] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-01-20 19:33:30 INFO  [] o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-01-20 19:33:30 INFO  [] o.s.web.servlet.DispatcherServlet - Completed initialization in 11 ms
+2026-01-20 19:33:31 INFO  [91c78cac] c.s.c.s.config.RequestIdFilter - Request started: GET /api/test/secure
+2026-01-20 19:33:31 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/test/secure] took 181 ms
+2026-01-20 20:13:17 WARN  [] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=26m59s275ms526µs900ns).
+2026-01-20 20:52:09 WARN  [] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=38m53s13ms993µs400ns).
+2026-01-20 21:07:46 INFO  [] o.s.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-01-20 21:07:46 INFO  [] o.s.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-01-20 21:07:46 INFO  [] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-01-20 21:07:46 INFO  [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-01-20 21:07:46 INFO  [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-01-20 21:08:05 INFO  [] o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+2026-01-20 21:08:05 INFO  [] c.softaura.com.softaura.Application - Starting Application using Java 24 with PID 27468 (D:\monolethic softaura\com.softaura\com.softaura\target\classes started by HP in D:\monolethic softaura\com.softaura)
+2026-01-20 21:08:05 DEBUG [] c.softaura.com.softaura.Application - Running with Spring Boot v4.0.1, Spring v7.0.2
+2026-01-20 21:08:05 INFO  [] c.softaura.com.softaura.Application - No active profile set, falling back to 1 default profile: "default"
+2026-01-20 21:08:08 INFO  [] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-01-20 21:08:08 INFO  [] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 151 ms. Found 2 JPA repository interfaces.
+2026-01-20 21:08:11 INFO  [] o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8082 (http)
+2026-01-20 21:08:11 INFO  [] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8082"]
+2026-01-20 21:08:11 INFO  [] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-01-20 21:08:11 INFO  [] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.15]
+2026-01-20 21:08:11 INFO  [] o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 5877 ms
+2026-01-20 21:08:11 DEBUG [] c.s.c.s.c.security.JwtAuthFilter - Filter 'jwtAuthFilter' configured for use
+2026-01-20 21:08:12 INFO  [] org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-01-20 21:08:12 INFO  [] org.hibernate.orm.core - HHH000001: Hibernate ORM core version 7.2.0.Final
+2026-01-20 21:08:13 INFO  [] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-01-20 21:08:13 INFO  [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-01-20 21:08:14 INFO  [] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@1c2b65cc
+2026-01-20 21:08:14 INFO  [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-01-20 21:08:14 WARN  [] org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-01-20 21:08:14 INFO  [] o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/softaura_auth]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 18.0
+	Default catalog/schema: softaura_auth/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-01-20 21:08:17 INFO  [] org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-01-20 21:08:17 INFO  [] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-01-20 21:08:17 INFO  [] o.s.d.j.r.q.QueryEnhancerFactories - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-01-20 21:08:18 WARN  [] o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-01-20 21:08:19 WARN  [] o.s.b.s.a.UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: 92925ed9-4a55-4eb0-b439-befeafc4fb2b
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-01-20 21:08:19 INFO  [] o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-01-20 21:08:21 INFO  [] o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8082"]
+2026-01-20 21:08:21 INFO  [] o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8082 (http) with context path '/'
+2026-01-20 21:08:21 INFO  [] c.softaura.com.softaura.Application - Started Application in 18.78 seconds (process running for 20.442)
+2026-01-20 21:11:55 INFO  [] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-01-20 21:11:55 INFO  [] o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-01-20 21:11:55 INFO  [] o.s.web.servlet.DispatcherServlet - Completed initialization in 213 ms
+2026-01-20 21:11:55 INFO  [3ff1b559] c.s.c.s.config.RequestIdFilter - Request started: POST /api/auth/login
+2026-01-20 21:11:56 INFO  [3ff1b559] c.s.c.s.auth.service.AuthServiceImpl - Login attempt for email=test2@test.com
+2026-01-20 21:12:00 INFO  [3ff1b559] c.s.c.s.auth.service.AuthServiceImpl - Login successful for email=test2@test.com
+2026-01-20 21:12:00 WARN  [] c.s.c.s.config.ApiTimingFilter - SLOW API [POST /api/auth/login] took 5037 ms
+2026-01-20 21:12:33 INFO  [d0854a19] c.s.c.s.config.RequestIdFilter - Request started: GET /api/intern/profile
+2026-01-20 21:12:33 INFO  [d0854a19] c.s.c.s.i.s.InternProfileService - Fetching intern profile for internId=7
+2026-01-20 21:12:33 ERROR [d0854a19] c.s.c.s.c.e.GlobalExceptionHandler - Unhandled exception
+java.lang.RuntimeException: Intern profile not found
+	at com.softaura.com.softaura.intern.service.InternProfileService.lambda$getMyProfile$0(InternProfileService.java:31)
+	at java.base/java.util.Optional.orElseThrow(Optional.java:403)
+	at com.softaura.com.softaura.intern.service.InternProfileService.getMyProfile(InternProfileService.java:30)
+	at com.softaura.com.softaura.intern.controller.InternProfileController.getMyProfile(InternProfileController.java:21)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:190)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1003)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:892)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:622)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:110)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at com.softaura.com.softaura.config.RequestIdFilter.doFilter(RequestIdFilter.java:38)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at com.softaura.com.softaura.config.ApiTimingFilter.doFilter(ApiTimingFilter.java:24)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:108)
+	at org.springframework.security.web.FilterChainProxy.lambda$doFilterInternal$3(FilterChainProxy.java:235)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:371)
+	at org.springframework.security.web.access.intercept.AuthorizationFilter.doFilter(AuthorizationFilter.java:101)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:126)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:120)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:100)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:181)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at com.softaura.com.softaura.config.security.JwtAuthFilter.doFilterInternal(JwtAuthFilter.java:74)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:110)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:96)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at org.springframework.web.filter.CorsFilter.doFilterInternal(CorsFilter.java:91)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90)
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:62)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:237)
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:195)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.ServletRequestPathFilter.doFilter(ServletRequestPathFilter.java:52)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:74)
+	at org.springframework.security.config.annotation.web.configuration.WebSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebSecurityConfiguration.java:317)
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:355)
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:272)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1778)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+	at java.base/java.lang.Thread.run(Thread.java:1447)
+2026-01-20 21:12:33 INFO  [] c.s.c.s.config.ApiTimingFilter - API [GET /api/intern/profile] took 193 ms
+2026-01-20 21:57:09 WARN  [] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=38m24s758ms666µs200ns).
+2026-01-20 22:46:58 WARN  [] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=49m49s141ms490µs500ns).
